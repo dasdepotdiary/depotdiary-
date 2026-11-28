@@ -1087,5 +1087,14 @@
     "excerpt": "Wo die Indizes vor dem verkürzten Handelstag stehen -- nur Zahlen.",
     "cover": "assets/posts/marktupdate_zwischenstand-27-11/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenrueckblick-28-11",
+    "title": "Diese Börsenwoche: Nasdaq +6,7 %, Nvidia +19,9 %.",
+    "category": "marktupdate",
+    "date": "2026-11-28",
+    "excerpt": "Was zwischen Montag und Freitag passiert ist.",
+    "cover": "assets/posts/marktupdate_wochenrueckblick-28-11/slide_1.webp",
+    "url": null
   }
 ]

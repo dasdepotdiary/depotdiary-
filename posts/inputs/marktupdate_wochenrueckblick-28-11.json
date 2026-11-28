@@ -1,0 +1,50 @@
+{
+  "eyebrow": "WOCHENRÜCKBLICK",
+  "hook": "Diese Börsenwoche: *Nasdaq +6,7 %, Nvidia +19,9 %*.",
+  "hook_sub": "Was zwischen Montag und Freitag passiert ist.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Montag: *Huang* ist zurück.",
+      "body": "Nvidia setzte Jensen Huang wieder als CEO ein. Die Aktie stieg an diesem Tag um 31,5%, der Nasdaq um 6,5%."
+    },
+    {
+      "type": "text",
+      "headline": "Dienstag und Mittwoch: *Schwankungen*.",
+      "body": "Am Dienstag gab Nvidia 5,9% nach. Am Mittwoch lag der Dow zwischenzeitlich mehr als 1.100 Punkte im Minus und schloss trotzdem 0,33% im Plus."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag und Freitag: *Feiertag*, dann Plus.",
+      "body": "Am Donnerstag war wegen Thanksgiving kein US-Handel. Im verkürzten Handel am Freitag legte der S&P 500 um 1,60% zu, der Nasdaq um 2,31%."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *Wochenbilanz* der Indizes.",
+      "stats": [
+        ["Nasdaq", "24.129,50", "+6,68%", "green"],
+        ["S&P 500", "7.297,49", "+5,60%", "green"],
+        ["Dow Jones", "50.774,94", "+5,46%", "green"],
+        ["DAX", "25.441,24", "+2,57%", "green"]
+      ],
+      "note": "Schlusskurse 20.11. bis 27.11. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "stats",
+      "headline": "Nvidia, Gold und *Bitcoin*.",
+      "stats": [
+        ["Nvidia", "150,49 USD", "+19,9%", "green"],
+        ["Gold", "3.640 USD", "+3,5%", "green"],
+        ["Bitcoin", "59.866 USD", "+1,8%", "green"]
+      ],
+      "note": "Gegenüber 20.11. Gold: Future. Bitcoin: Tageswert vom 27.11."
+    },
+    {
+      "type": "text",
+      "headline": "Der *VIX* ist gefallen.",
+      "body": "Der Index für die erwartete Schwankungsbreite am US-Markt fiel auf Wochensicht von 35,89 auf 23,81 Punkte."
+    }
+  ],
+  "cta_headline": "Wie war *deine* Börsenwoche?",
+  "cta_body": "Der letzte Handelstag im November ist Montag, der 30.11. Schreib deine Woche in die Kommentare. Keine Anlageberatung -- nur Zahlen, keine Bewertung."
+}
