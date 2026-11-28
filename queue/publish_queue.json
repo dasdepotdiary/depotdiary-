@@ -6332,10 +6332,12 @@
   {
     "post_name": "zitat_2026-11-28b",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-28T17:00:00+01:00",
     "claimed_by": "Surface4RA-32908-287e7043",
-    "claimed_at": "2026-11-28T16:04:17.375363+00:00"
+    "claimed_at": "2026-11-28T16:04:17.375363+00:00",
+    "published_at": "2026-11-28T16:04:29.869687+00:00",
+    "media_id": "18136234309706922"
   },
   {
     "post_name": "reel_wochenrueckblick_2026-11-28",
