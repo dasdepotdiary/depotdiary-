@@ -6363,12 +6363,14 @@
   {
     "post_name": "marktupdate_wochenrueckblick-28-11",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-28T17:10:00+01:00",
     "slide_count": 8,
     "caption": "Wochenrückblick: Nasdaq +6,7 %, Nvidia +19,9 %.\n\nS&P 500 +5,6 %, Dow Jones +5,5 %, DAX +2,6 % (Schlusskurse 20.11. bis 27.11.). Am Montag kehrte Jensen Huang als Nvidia-CEO zurück, am Donnerstag war wegen Thanksgiving kein US-Handel.\n\nWie war deine Woche? 👇\n\nQuelle: Yahoo Finance. Keine Anlageberatung -- nur Zahlen, keine Bewertung.\n\n#depotdiary #boerse #wochenrueckblick #nasdaq #nvidia #finanzen",
     "claimed_by": "Surface4RA-26160-709548d6",
-    "claimed_at": "2026-11-28T16:13:09.228531+00:00"
+    "claimed_at": "2026-11-28T16:13:09.228531+00:00",
+    "published_at": "2026-11-28T16:14:04.245444+00:00",
+    "media_id": "18110652056643428"
   },
   {
     "post_name": "story_post_ankuendigung_wochenrueckblick_nov28",
