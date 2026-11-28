@@ -6375,9 +6375,11 @@
   {
     "post_name": "story_post_ankuendigung_wochenrueckblick_nov28",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-28T17:12:00+01:00",
     "claimed_by": "Surface4RA-26160-709548d6",
-    "claimed_at": "2026-11-28T16:14:06.544037+00:00"
+    "claimed_at": "2026-11-28T16:14:06.544037+00:00",
+    "published_at": "2026-11-28T16:14:21.035996+00:00",
+    "media_id": "18023310266986349"
   }
 ]
