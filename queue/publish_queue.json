@@ -6397,8 +6397,10 @@
   {
     "post_name": "story_post_ankuendigung_wochenausblick_nov29",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-11-29T12:32:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-11-29T12:32:00+01:00",
+    "claimed_by": "Surface4RA-47624-6a0e3738",
+    "claimed_at": "2026-11-29T11:38:30.761087+00:00"
   },
   {
     "post_name": "heuteagenda_2026-11-29",
