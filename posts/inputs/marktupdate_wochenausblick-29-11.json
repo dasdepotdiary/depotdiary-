@@ -1,0 +1,34 @@
+{
+  "eyebrow": "WOCHENAUSBLICK",
+  "hook": "Diese Börsenwoche: *Jobdaten, Salesforce & Marvell*.",
+  "hook_sub": "Ausgewählte Termine vom 30.11. bis 4.12. -- ohne Prognose.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Montag: *Monatsende* und Inflation.",
+      "body": "Letzter Handelstag im November. In Deutschland steht laut Veröffentlichungskalender die vorläufige Inflationsrate an. In den USA ist Cyber Monday."
+    },
+    {
+      "type": "text",
+      "headline": "Dienstag: *Eurozone* und ISM.",
+      "body": "Schnellschätzung zur Inflation in der Eurozone um 11:00 Uhr, ISM-Index für die US-Industrie um 16:00 Uhr. Nach US-Börsenschluss: Zahlen von Marvell und Okta."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwoch: *Salesforce* und Snowflake.",
+      "body": "Beide Unternehmen legen nach US-Börsenschluss ihre Quartalszahlen vor."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: *Handel* und Dienstleister.",
+      "body": "Kroger und Dollar General berichten vor US-Börsenstart. Um 16:00 Uhr folgt der ISM-Index für den US-Dienstleistungssektor."
+    },
+    {
+      "type": "text",
+      "headline": "Freitag: der *US-Jobbericht*.",
+      "body": "Um 14:30 Uhr erscheint der US-Arbeitsmarktbericht für November. Er kommt wenige Tage vor der Fed-Sitzung am 8. und 9. Dezember."
+    }
+  ],
+  "cta_headline": "Welcher Termin interessiert *dich*?",
+  "cta_body": "Schreib es in die Kommentare. Alle Uhrzeiten in deutscher Zeit. Keine Anlageberatung -- nur Termine, keine Prognose."
+}

@@ -133,5 +133,10 @@
     "term": "Marktbreite",
     "definition": "Wie viele Aktien eine Bewegung mittragen. Steigen nur wenige grosse Werte, ist die Marktbreite gering. Steigen viele Aktien mit, ist sie hoch.",
     "example": "Ein Index kann steigen, obwohl die Mehrheit seiner Aktien faellt -- wenn ein paar Schwergewichte stark zulegen."
+  },
+  "2026-11-29": {
+    "term": "ISM-Index",
+    "definition": "Monatliche Umfrage unter US-Einkaufsmanagern. Werte über 50 deuten auf Wachstum im jeweiligen Sektor hin, Werte unter 50 auf Rückgang.",
+    "example": "Diese Woche erscheint der Index für die Industrie am Dienstag und für Dienstleister am Donnerstag."
   }
 }

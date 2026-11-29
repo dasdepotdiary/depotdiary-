@@ -1096,5 +1096,14 @@
     "excerpt": "Was zwischen Montag und Freitag passiert ist.",
     "cover": "assets/posts/marktupdate_wochenrueckblick-28-11/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenausblick-29-11",
+    "title": "Diese Börsenwoche: Jobdaten, Salesforce & Marvell.",
+    "category": "marktupdate",
+    "date": "2026-11-29",
+    "excerpt": "Ausgewählte Termine vom 30.11. bis 4.12. -- ohne Prognose.",
+    "cover": "assets/posts/marktupdate_wochenausblick-29-11/slide_1.webp",
+    "url": null
   }
 ]

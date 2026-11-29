@@ -51,22 +51,22 @@ OWN_HANDLE = "@DASDEPOTDIARY"
 
 QUESTIONS = [
     {
-        "q": "Welcher US-Index legte in dieser Woche am staerksten zu?",
-        "options": ["Dow Jones", "S&P 500", "Nasdaq"],
-        "correct": 2,
-        "explain": "Der Nasdaq gewann auf Wochensicht 6,7%, der S&P 500 5,6% und der Dow 5,5%.",
-    },
-    {
-        "q": "Wer kehrte am Montag als CEO zu Nvidia zurueck?",
-        "options": ["Jensen Huang", "Colette Kress", "Michael Dell"],
-        "correct": 0,
-        "explain": "Der Verwaltungsrat setzte Huang wieder ein, Kress ist erneut Finanzchefin.",
-    },
-    {
-        "q": "Warum war am Donnerstag kein US-Handel?",
-        "options": ["Wegen eines Boersencrashs", "Wegen Thanksgiving", "Wegen der Fed-Sitzung"],
+        "q": "Welcher Wert trennt beim ISM-Index Wachstum und Rückgang?",
+        "options": ["0", "50", "100"],
         "correct": 1,
-        "explain": "Thanksgiving ist ein Feiertag ohne Handel. Am Freitag wurde verkuerzt gehandelt.",
+        "explain": "Über 50 deutet auf Wachstum hin, unter 50 auf Rückgang.",
+    },
+    {
+        "q": "An welchem Tag erscheint diese Woche der US-Arbeitsmarktbericht?",
+        "options": ["Montag", "Mittwoch", "Freitag"],
+        "correct": 2,
+        "explain": "Er ist für Freitag, den 4. Dezember, angesetzt.",
+    },
+    {
+        "q": "Was ist der Cyber Monday?",
+        "options": ["Aktionstag im Online-Handel", "Ein Börsenfeiertag", "Eine Fed-Sitzung"],
+        "correct": 0,
+        "explain": "Der Montag nach Thanksgiving, an dem Online-Händler mit Rabatten werben.",
     },
 ]
 

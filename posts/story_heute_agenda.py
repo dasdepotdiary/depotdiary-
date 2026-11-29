@@ -55,10 +55,11 @@ def slide_agenda(items):
 
 def main():
     items = [
-        {"time": "HEUTE", "headline": "Verkuerzter US-Handel nach Thanksgiving.",
-         "body": "NYSE und Nasdaq schliessen um 13:00 Uhr US-Ostkuestenzeit, das ist 19:00 Uhr deutscher Zeit."},
-        {"time": "HEUTE", "headline": "Black Friday im US-Einzelhandel.",
-         "body": "Der Freitag nach Thanksgiving gilt als Start der Weihnachtseinkaufssaison."},
+        {"time": "MO", "headline": "Monatsende, Inflation Deutschland.", "body": "Dazu Cyber Monday in den USA."},
+        {"time": "DI", "headline": "Eurozonen-Inflation und ISM Industrie.", "body": "Abends Zahlen von Marvell und Okta."},
+        {"time": "MI", "headline": "Salesforce und Snowflake.", "body": "Quartalszahlen nach US-Börsenschluss."},
+        {"time": "DO", "headline": "Kroger, Dollar General, ISM Services.", "body": "Handel und Dienstleistungssektor."},
+        {"time": "FR", "headline": "US-Arbeitsmarktbericht.", "body": "14:30 Uhr deutscher Zeit."},
     ]
     img = slide_agenda(items)
     img.save(TT_DIR / "slide_1.png")
