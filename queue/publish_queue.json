@@ -6385,12 +6385,14 @@
   {
     "post_name": "marktupdate_wochenausblick-29-11",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-29T12:30:00+01:00",
     "slide_count": 7,
     "caption": "Wochenausblick: Jobdaten, Salesforce & Marvell.\n\n• Mo: Monatsende, vorläufige Inflationsrate Deutschland, Cyber Monday\n• Di: Inflation Eurozone, ISM Industrie, Marvell und Okta\n• Mi: Salesforce und Snowflake\n• Do: Kroger, Dollar General, ISM Services\n• Fr: US-Arbeitsmarktbericht\n\nWelcher Termin interessiert dich? 👇\n\nAusgewählte Termine, deutsche Zeit. Quellen: Unternehmen, ISM, Eurostat, BLS, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #wochenausblick #salesforce #marvell #finanzen",
     "claimed_by": "Surface4RA-47624-6a0e3738",
-    "claimed_at": "2026-11-29T11:37:04.649488+00:00"
+    "claimed_at": "2026-11-29T11:37:04.649488+00:00",
+    "published_at": "2026-11-29T11:38:27.923011+00:00",
+    "media_id": "18002718885016342"
   },
   {
     "post_name": "story_post_ankuendigung_wochenausblick_nov29",
