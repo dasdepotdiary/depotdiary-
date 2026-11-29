@@ -6407,10 +6407,12 @@
   {
     "post_name": "heuteagenda_2026-11-29",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-29T12:33:00+01:00",
     "claimed_by": "Surface4RA-47624-6a0e3738",
-    "claimed_at": "2026-11-29T11:38:51.779024+00:00"
+    "claimed_at": "2026-11-29T11:38:51.779024+00:00",
+    "published_at": "2026-11-29T11:39:10.011020+00:00",
+    "media_id": "18134389405872263"
   },
   {
     "post_name": "fachbegriff_2026-11-29",
