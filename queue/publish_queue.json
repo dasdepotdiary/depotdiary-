@@ -6474,9 +6474,11 @@
   {
     "post_name": "story_post_ankuendigung_reel_wochenausblick_nov29",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-29T15:02:00+01:00",
     "claimed_by": "ip-10-0-135-114-2403-42015fce",
-    "claimed_at": "2026-11-29T16:51:19.057955+00:00"
+    "claimed_at": "2026-11-29T16:51:19.057955+00:00",
+    "published_at": "2026-11-29T16:51:29.039483+00:00",
+    "media_id": "18130082665926821"
   }
 ]
