@@ -6427,8 +6427,10 @@
   {
     "post_name": "zitat_2026-11-29",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-11-29T12:35:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-11-29T12:35:00+01:00",
+    "claimed_by": "Surface4RA-47624-6a0e3738",
+    "claimed_at": "2026-11-29T11:39:32.209373+00:00"
   },
   {
     "post_name": "format_aktienquiz_2026-11-29",
