@@ -6457,8 +6457,10 @@
   {
     "post_name": "zitat_2026-11-29b",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-11-29T18:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-11-29T18:00:00+01:00",
+    "claimed_by": "runnervm3lb7s-2240-bb8fdfd5",
+    "claimed_at": "2026-11-29T23:01:32.263346+00:00"
   },
   {
     "post_name": "reel_wochenausblick_2026-11-29",
