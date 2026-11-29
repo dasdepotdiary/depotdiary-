@@ -6459,5 +6459,18 @@
     "action": "story",
     "status": "pending",
     "fire_at": "2026-11-29T18:00:00+01:00"
+  },
+  {
+    "post_name": "reel_wochenausblick_2026-11-29",
+    "action": "reel",
+    "status": "pending",
+    "fire_at": "2026-11-29T15:00:00+01:00",
+    "caption": "Diese Börsenwoche in 30 Sekunden 🗓️\n\n• Mo: Inflation Deutschland, Cyber Monday\n• Di: Inflation Eurozone, ISM Industrie, Marvell\n• Mi: Salesforce und Snowflake\n• Do: Kroger, Dollar General, ISM Services\n• Fr: US-Arbeitsmarktbericht (14:30 Uhr)\n\nWelcher Termin interessiert dich? 👇\n\nStimme: KI-generiert. Ausgewählte Termine, keine Prognose. Keine Anlageberatung.\n\n#wochenausblick #börse #aktien #salesforce #finanzen #depotdiary"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_wochenausblick_nov29",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-29T15:02:00+01:00"
   }
 ]
