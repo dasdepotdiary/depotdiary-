@@ -1,0 +1,40 @@
+{
+  "eyebrow": "INFLATION",
+  "hook": "Deutschland im November: *2,6 % Inflation*.",
+  "hook_sub": "Die vorläufigen Zahlen von Destatis -- nur Daten.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Zahlen* im Überblick.",
+      "stats": [
+        ["Inflationsrate", "zum Vorjahresmonat", "+2,6%", "green"],
+        ["Kerninflation", "ohne Nahrung und Energie", "+2,2%", "green"],
+        ["Energie", "zum Vorjahresmonat", "+9,6%", "green"],
+        ["HVPI", "für den EU-Vergleich", "+2,7%", "green"]
+      ],
+      "note": "Vorläufige Werte, November 2026. Quelle: Destatis."
+    },
+    {
+      "type": "text",
+      "headline": "Der *Verlauf*.",
+      "body": "September: 3,3%. Oktober: 2,8%. November: 2,6%. Eine niedrigere Rate heißt: Die Preise steigen im Jahresvergleich langsamer, nicht dass alles billiger ist."
+    },
+    {
+      "type": "text",
+      "headline": "Zum *Vormonat*.",
+      "body": "Gegenüber Oktober sanken die Verbraucherpreise um 0,5%. Dieser Wert ist etwas anderes als die Jahresrate."
+    },
+    {
+      "type": "text",
+      "headline": "*Energie* im Blick.",
+      "body": "Die Energiepreise lagen 9,6% über dem Vorjahresmonat. Im Oktober waren es 12,7%, im September 15,1%."
+    },
+    {
+      "type": "text",
+      "headline": "Was als *Nächstes* kommt.",
+      "body": "Morgen, am 1. Dezember, folgt die Schnellschätzung für die Eurozone. Die endgültigen deutschen Zahlen erscheinen am 10. Dezember."
+    }
+  ],
+  "cta_headline": "Merkst *du* die Preise im Alltag?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur amtliche Zahlen, keine Prognose."
+}

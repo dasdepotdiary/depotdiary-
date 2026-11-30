@@ -6484,5 +6484,43 @@
     "claimed_at": "2026-11-29T16:51:19.057955+00:00",
     "published_at": "2026-11-29T16:51:29.039483+00:00",
     "media_id": "18130082665926821"
+  },
+  {
+    "post_name": "marktupdate_inflation-30-11",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-11-30T20:56:00+01:00",
+    "slide_count": 7,
+    "caption": "Inflation in Deutschland: 2,6 % im November (vorläufig).\n\n• Oktober: 2,8 %, September: 3,3 %\n• Kerninflation: 2,2 %\n• Energie: +9,6 % zum Vorjahresmonat\n• Gegenüber Oktober: −0,5 %\n\nMerkst du die Preise im Alltag? 👇\n\nQuelle: Destatis, vorläufige Zahlen vom 30.11.2026. Keine Anlageberatung.\n\n#depotdiary #inflation #destatis #wirtschaft #finanzen #boerse"
+  },
+  {
+    "post_name": "story_post_ankuendigung_inflation_nov30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T20:57:00+01:00"
+  },
+  {
+    "post_name": "fachbegriff_2026-11-30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T20:58:00+01:00"
+  },
+  {
+    "post_name": "zitat_2026-11-30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T20:59:00+01:00"
+  },
+  {
+    "post_name": "format_aktienquiz_2026-11-30",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-11-30T21:00:00+01:00"
+  },
+  {
+    "post_name": "zitat_2026-11-30b",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T21:01:00+01:00"
   }
 ]

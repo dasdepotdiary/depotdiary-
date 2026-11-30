@@ -138,5 +138,10 @@
     "term": "ISM-Index",
     "definition": "Monatliche Umfrage unter US-Einkaufsmanagern. Werte über 50 deuten auf Wachstum im jeweiligen Sektor hin, Werte unter 50 auf Rückgang.",
     "example": "Diese Woche erscheint der Index für die Industrie am Dienstag und für Dienstleister am Donnerstag."
+  },
+  "2026-11-30": {
+    "term": "Kerninflation",
+    "definition": "Die Inflationsrate ohne Nahrungsmittel und Energie. Diese Preise schwanken oft stark, ohne sie wird der Grundtrend besser sichtbar.",
+    "example": "Im November lag die Kerninflation in Deutschland laut Destatis vorläufig bei 2,2 Prozent."
   }
 }

@@ -51,22 +51,22 @@ OWN_HANDLE = "@DASDEPOTDIARY"
 
 QUESTIONS = [
     {
-        "q": "Welcher Wert trennt beim ISM-Index Wachstum und Rückgang?",
-        "options": ["0", "50", "100"],
+        "q": "Wie hoch war die deutsche Inflationsrate im November (vorläufig)?",
+        "options": ["1,6%", "2,6%", "3,6%"],
         "correct": 1,
-        "explain": "Über 50 deutet auf Wachstum hin, unter 50 auf Rückgang.",
+        "explain": "Laut Destatis 2,6% zum Vorjahresmonat, nach 2,8% im Oktober.",
     },
     {
-        "q": "An welchem Tag erscheint diese Woche der US-Arbeitsmarktbericht?",
-        "options": ["Montag", "Mittwoch", "Freitag"],
+        "q": "Was wird bei der Kerninflation herausgerechnet?",
+        "options": ["Mieten und Löhne", "Autos und Reisen", "Nahrungsmittel und Energie"],
         "correct": 2,
-        "explain": "Er ist für Freitag, den 4. Dezember, angesetzt.",
+        "explain": "Diese Preise schwanken oft besonders stark.",
     },
     {
-        "q": "Was ist der Cyber Monday?",
-        "options": ["Aktionstag im Online-Handel", "Ein Börsenfeiertag", "Eine Fed-Sitzung"],
+        "q": "Wie veränderten sich die Preise gegenüber Oktober?",
+        "options": ["Minus 0,5%", "Plus 0,5%", "Unverändert"],
         "correct": 0,
-        "explain": "Der Montag nach Thanksgiving, an dem Online-Händler mit Rabatten werben.",
+        "explain": "Zum Vormonat sanken sie um 0,5%, zum Vorjahresmonat stiegen sie um 2,6%.",
     },
 ]
 
