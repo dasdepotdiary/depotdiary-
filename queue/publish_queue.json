@@ -6593,10 +6593,12 @@
   {
     "post_name": "story_post_ankuendigung_november_bilanz",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-30T22:12:00+01:00",
     "claimed_by": "Surface4RA-37912-233c2502",
-    "claimed_at": "2026-11-30T21:14:55.740867+00:00"
+    "claimed_at": "2026-11-30T21:14:55.740867+00:00",
+    "published_at": "2026-11-30T21:15:07.692254+00:00",
+    "media_id": "18105666893385861"
   },
   {
     "post_name": "tagesereignisse_2026-11-30",
