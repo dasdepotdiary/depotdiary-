@@ -6500,10 +6500,12 @@
   {
     "post_name": "story_post_ankuendigung_inflation_nov30",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-30T20:57:00+01:00",
     "claimed_by": "Surface4RA-59896-5cce78e3",
-    "claimed_at": "2026-11-30T20:03:01.998850+00:00"
+    "claimed_at": "2026-11-30T20:03:01.998850+00:00",
+    "published_at": "2026-11-30T20:03:13.360877+00:00",
+    "media_id": "18082440851393005"
   },
   {
     "post_name": "fachbegriff_2026-11-30",
