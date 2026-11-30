@@ -6556,5 +6556,18 @@
     "claimed_at": "2026-11-30T20:05:03.607464+00:00",
     "published_at": "2026-11-30T20:05:13.743506+00:00",
     "media_id": "18122395888786187"
+  },
+  {
+    "post_name": "reel_inflation_2026-11-30",
+    "action": "reel",
+    "status": "pending",
+    "fire_at": "2026-11-30T21:14:00+01:00",
+    "caption": "2,6 % Inflation in Deutschland 🛒\n\n• November (vorläufig): 2,6 %\n• Oktober: 2,8 % · September: 3,3 %\n• Energie: +9,6 % zum Vorjahresmonat\n• Kerninflation: 2,2 %\n• Gegenüber Oktober: −0,5 %\n\nMerkst du das im Alltag? 👇\n\nStimme: KI-generiert. Quelle: Destatis. Keine Anlageberatung.\n\n#inflation #wirtschaft #destatis #finanzen #geld #depotdiary"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_inflation_nov30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T21:15:00+01:00"
   }
 ]
