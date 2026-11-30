@@ -6510,10 +6510,12 @@
   {
     "post_name": "fachbegriff_2026-11-30",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-30T20:58:00+01:00",
     "claimed_by": "Surface4RA-59896-5cce78e3",
-    "claimed_at": "2026-11-30T20:03:15.771846+00:00"
+    "claimed_at": "2026-11-30T20:03:15.771846+00:00",
+    "published_at": "2026-11-30T20:03:25.390879+00:00",
+    "media_id": "18197910946398111"
   },
   {
     "post_name": "zitat_2026-11-30",
