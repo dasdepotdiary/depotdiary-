@@ -6571,9 +6571,11 @@
   {
     "post_name": "story_post_ankuendigung_reel_inflation_nov30",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-11-30T21:15:00+01:00",
     "claimed_by": "Surface4RA-55016-45842883",
-    "claimed_at": "2026-11-30T20:17:46.304938+00:00"
+    "claimed_at": "2026-11-30T20:17:46.304938+00:00",
+    "published_at": "2026-11-30T20:17:57.119598+00:00",
+    "media_id": "17961844347266389"
   }
 ]
