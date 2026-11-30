@@ -6488,10 +6488,12 @@
   {
     "post_name": "marktupdate_inflation-30-11",
     "action": "carousel",
-    "status": "pending",
+    "status": "claiming",
     "fire_at": "2026-11-30T20:56:00+01:00",
     "slide_count": 7,
-    "caption": "Inflation in Deutschland: 2,6 % im November (vorläufig).\n\n• Oktober: 2,8 %, September: 3,3 %\n• Kerninflation: 2,2 %\n• Energie: +9,6 % zum Vorjahresmonat\n• Gegenüber Oktober: −0,5 %\n\nMerkst du die Preise im Alltag? 👇\n\nQuelle: Destatis, vorläufige Zahlen vom 30.11.2026. Keine Anlageberatung.\n\n#depotdiary #inflation #destatis #wirtschaft #finanzen #boerse"
+    "caption": "Inflation in Deutschland: 2,6 % im November (vorläufig).\n\n• Oktober: 2,8 %, September: 3,3 %\n• Kerninflation: 2,2 %\n• Energie: +9,6 % zum Vorjahresmonat\n• Gegenüber Oktober: −0,5 %\n\nMerkst du die Preise im Alltag? 👇\n\nQuelle: Destatis, vorläufige Zahlen vom 30.11.2026. Keine Anlageberatung.\n\n#depotdiary #inflation #destatis #wirtschaft #finanzen #boerse",
+    "claimed_by": "Surface4RA-59896-5cce78e3",
+    "claimed_at": "2026-11-30T20:02:10.839414+00:00"
   },
   {
     "post_name": "story_post_ankuendigung_inflation_nov30",
