@@ -5,7 +5,7 @@
     <link>https://dasdepotdiary.github.io/depotdiary-/</link>
     <description>Ein 19-jähriges Depot, offen dokumentiert. Keine Anlageberatung, nur mein eigener Weg.</description>
     <language>de-AT</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:52:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:08:27 +0000</lastBuildDate>
     <item>
       <title>Deutschland im November: 2,6 % Inflation.</title>
       <link>https://dasdepotdiary.github.io/depotdiary-/archiv/</link>
@@ -13,6 +13,14 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <category>marktupdate</category>
       <description>Die vorläufigen Zahlen von Destatis -- nur Daten.</description>
+    </item>
+    <item>
+      <title>Der November an der Börse: Nasdaq -3,8 %.</title>
+      <link>https://dasdepotdiary.github.io/depotdiary-/archiv/</link>
+      <guid isPermaLink="false">marktupdate_november-bilanz</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <category>marktupdate</category>
+      <description>Der Monat in Zahlen -- Schlusskurse 30.10. bis 30.11.</description>
     </item>
     <item>
       <title>Diese Börsenwoche: Jobdaten, Salesforce &amp; Marvell.</title>

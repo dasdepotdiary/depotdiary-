@@ -251,21 +251,21 @@ def slide_stock(stock, idx, total):
 
 def main():
     stocks = [
-        {"name": "Shopify", "ticker": "SHOP", "price": 133.40, "change_pct": 0.82, "as_of": "25.11. Schluss", "pe": 81.84,
-         "forward_pe": 54.23, "peg": 2.80, "div_yield": 0, "earnings_growth": None, "beta": 2.66,
-         "market_cap": "171,6 Mrd. USD", "volume": "7,3 Mio.", "week52_low": 94.00, "week52_high": 180.88,
-         "note": "Software fuer Online-Shops -- heute ist Black Friday. Der Kurs liegt rund 26% unter dem 52-Wochen-Hoch (180,88 USD).",
-         "csv_path": DATA_DIR / "SHOP.csv", "accent": GREEN},
-        {"name": "eBay", "ticker": "EBAY", "price": 115.54, "change_pct": 1.56, "as_of": "25.11. Schluss", "pe": 25.23,
-         "forward_pe": 16.79, "peg": 2.48, "div_yield": 1.07, "earnings_growth": -18.1, "beta": 1.27,
-         "market_cap": "50,7 Mrd. USD", "volume": "4,5 Mio.", "week52_low": 78.03, "week52_high": 127.74,
-         "note": "Online-Marktplatz. Der Kurs liegt rund 10% unter dem 52-Wochen-Hoch (127,74 USD).",
-         "csv_path": DATA_DIR / "EBAY.csv", "accent": OCHRE},
-        {"name": "Etsy", "ticker": "ETSY", "price": 78.90, "change_pct": -1.00, "as_of": "25.11. Schluss", "pe": 20.98,
-         "forward_pe": None, "peg": None, "div_yield": 0, "earnings_growth": None, "beta": 1.78,
-         "market_cap": "6,8 Mrd. USD", "volume": "2,1 Mio.", "week52_low": 44.00, "week52_high": 97.85,
-         "note": "Marktplatz fuer Handgemachtes. Der Kurs liegt rund 19% unter dem 52-Wochen-Hoch (97,85 USD).",
-         "csv_path": DATA_DIR / "ETSY.csv", "accent": CAT_TEAL},
+        {"name": "Marvell", "ticker": "MRVL", "price": 144.93, "change_pct": 3.12, "as_of": "30.11. Schluss", "pe": 44.46,
+         "forward_pe": 19.60, "peg": 7.93, "div_yield": 0.17, "earnings_growth": 50.0, "beta": 2.33,
+         "market_cap": "130,4 Mrd. USD", "volume": "30,6 Mio.", "week52_low": 70.69, "week52_high": 329.88,
+         "note": "Chip-Entwickler. Quartalszahlen am Dienstag nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "MRVL.csv", "accent": GREEN},
+        {"name": "Salesforce", "ticker": "CRM", "price": 193.58, "change_pct": -2.34, "as_of": "30.11. Schluss", "pe": 17.61,
+         "forward_pe": 12.07, "peg": 0.52, "div_yield": 0.89, "earnings_growth": 118.9, "beta": 1.23,
+         "market_cap": "159,3 Mrd. USD", "volume": "5,7 Mio.", "week52_low": 146.32, "week52_high": 269.11,
+         "note": "Software für Kundenverwaltung. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "CRM.csv", "accent": OCHRE},
+        {"name": "Snowflake", "ticker": "SNOW", "price": 291.26, "change_pct": 5.42, "as_of": "30.11. Schluss", "pe": None,
+         "forward_pe": 94.24, "peg": None, "div_yield": 0, "earnings_growth": None, "beta": 1.32,
+         "market_cap": "102,8 Mrd. USD", "volume": "8,3 Mio.", "week52_low": 118.30, "week52_high": 384.56,
+         "note": "Cloud-Datenplattform. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "SNOW.csv", "accent": CAT_TEAL},
     ]
     for i, stock in enumerate(stocks, start=1):
         img = slide_stock(stock, i, len(stocks))

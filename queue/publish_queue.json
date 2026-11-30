@@ -6577,5 +6577,31 @@
     "claimed_at": "2026-11-30T20:17:46.304938+00:00",
     "published_at": "2026-11-30T20:17:57.119598+00:00",
     "media_id": "17961844347266389"
+  },
+  {
+    "post_name": "marktupdate_november-bilanz",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-11-30T22:11:00+01:00",
+    "slide_count": 6,
+    "caption": "November-Bilanz: Nasdaq −3,8 %, S&P 500 −3,1 %.\n\n• Dow Jones −1,8 % · DAX −1,7 %\n• Seit dem Tief am 20.11.: Nasdaq +8,2 %, S&P 500 +6,3 %\n• Nvidia −25,5 % im Monat\n• VIX von 19,4 auf 21,5\n\nWie war dein November? 👇\n\nSchlusskurse 30.10. bis 30.11., Quelle: Yahoo Finance. Keine Anlageberatung -- nur Zahlen, keine Bewertung.\n\n#depotdiary #boerse #november #nasdaq #sp500 #dax #finanzen"
+  },
+  {
+    "post_name": "story_post_ankuendigung_november_bilanz",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T22:12:00+01:00"
+  },
+  {
+    "post_name": "tagesereignisse_2026-11-30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-11-30T22:12:00+01:00"
+  },
+  {
+    "post_name": "aktiencheck_2026-11-30",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-11-30T22:13:00+01:00"
   }
 ]

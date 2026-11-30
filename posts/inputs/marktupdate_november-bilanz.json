@@ -1,0 +1,44 @@
+{
+  "eyebrow": "MONATSBILANZ",
+  "hook": "Der November an der Börse: *Nasdaq -3,8 %*.",
+  "hook_sub": "Der Monat in Zahlen -- Schlusskurse 30.10. bis 30.11.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Indizes* im November.",
+      "stats": [
+        ["Nasdaq", "24.479,21", "-3,77%", "red"],
+        ["S&P 500", "7.344,73", "-3,10%", "red"],
+        ["Dow Jones", "50.823,73", "-1,83%", "red"],
+        ["DAX", "25.373,68", "-1,72%", "red"]
+      ],
+      "note": "Veränderung vom 30.10. bis 30.11. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "stats",
+      "headline": "Seit dem *Tief* vom 20.11.",
+      "stats": [
+        ["Nasdaq", "von 22.617,73", "+8,23%", "green"],
+        ["S&P 500", "von 6.910,39", "+6,29%", "green"],
+        ["Dow Jones", "von 48.147,33", "+5,56%", "green"]
+      ],
+      "note": "Am 20.11. lagen die niedrigsten Schlusskurse der drei US-Indizes im November."
+    },
+    {
+      "type": "text",
+      "headline": "*Nvidia* im November.",
+      "body": "Am 20.11. fiel die Aktie um 14%. Laut einem Reuters-Bericht prüfen SEC-Mitarbeiter die Bilanzierung. Am 23.11. setzte Nvidia Jensen Huang wieder als CEO ein."
+    },
+    {
+      "type": "stats",
+      "headline": "Nvidia und *VIX*.",
+      "stats": [
+        ["Nvidia", "152,55 USD", "-25,5%", "red"],
+        ["VIX", "von 19,42 auf 21,53", "+10,9%", "green"]
+      ],
+      "note": "Monatsveränderung. Der VIX misst die erwartete Schwankungsbreite."
+    }
+  ],
+  "cta_headline": "Wie war *dein* November?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen und berichtete Fakten, keine Bewertung."
+}

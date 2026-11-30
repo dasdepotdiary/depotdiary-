@@ -1114,5 +1114,14 @@
     "excerpt": "Die vorläufigen Zahlen von Destatis -- nur Daten.",
     "cover": "assets/posts/marktupdate_inflation-30-11/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_november-bilanz",
+    "title": "Der November an der Börse: Nasdaq -3,8 %.",
+    "category": "marktupdate",
+    "date": "2026-11-30",
+    "excerpt": "Der Monat in Zahlen -- Schlusskurse 30.10. bis 30.11.",
+    "cover": "assets/posts/marktupdate_november-bilanz/slide_1.webp",
+    "url": null
   }
 ]

@@ -58,15 +58,16 @@ def slide_tagesereignisse(events):
 
 def main():
     events = [
-        {"headline": "Verkuerzter Handel am Freitag: S&P 500 +1,60% auf 7.297, Nasdaq +2,31% auf 24.130, Dow +1,18% auf 50.775.",
-         "body": "Der DAX schloss 0,9% im Plus bei 25.441 Punkten, der VIX fiel auf 23,8."},
-        {"headline": "Die Woche: S&P 500 +5,6%, Nasdaq +6,7%, Dow +5,5%.",
-         "body": "Laut Berichten fuer den S&P 500 die beste Woche seit April 2025, fuer den Dow die groesste seit Oktober 2022."},
-        {"headline": "Nvidia auf Wochensicht +19,9% auf 150,49 USD.",
-         "body": "Am Montag war Jensen Huang als CEO zurueckgekehrt."},
-        {"headline": "Trotz Wochenplus: November bleibt schwach.",
-         "body": "Laut Berichten waren S&P 500 und Nasdaq auf Kurs fuer den schwaechsten November seit 2008."},
-        {"headline": "Am Wochenende kein Handel.", "body": "Die US-Boersen oeffnen wieder am Montag, 30. November."},
+        {"headline": "Montag: S&P 500 +0,65% auf 7.345, Nasdaq +1,45% auf 24.479, Dow +0,10% auf 50.824.",
+         "body": "Der DAX schloss 0,27% im Minus bei 25.374 Punkten."},
+        {"headline": "November beendet: Nasdaq -3,8%, S&P 500 -3,1%, Dow -1,8%, DAX -1,7%.",
+         "body": "Gerechnet vom Schlusskurs 30.10. bis 30.11."},
+        {"headline": "Deutschland: Inflation im November vorläufig 2,6%.",
+         "body": "Im Oktober waren es laut Destatis 2,8%."},
+        {"headline": "Nvidia heute +1,4% auf 152,55 USD.",
+         "body": "Auf Monatssicht steht ein Minus von 25,5%."},
+        {"headline": "Morgen: Eurozonen-Inflation, ISM Industrie, Zahlen von Marvell und Okta.",
+         "body": "Inflation um 11:00 Uhr, ISM-Index um 16:00 Uhr."},
     ]
     img = slide_tagesereignisse(events)
     img.save(TT_DIR / "slide_1.png")
