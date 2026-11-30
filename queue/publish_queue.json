@@ -6603,8 +6603,10 @@
   {
     "post_name": "tagesereignisse_2026-11-30",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-11-30T22:12:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-11-30T22:12:00+01:00",
+    "claimed_by": "Surface4RA-37912-233c2502",
+    "claimed_at": "2026-11-30T21:15:10.348453+00:00"
   },
   {
     "post_name": "aktiencheck_2026-11-30",
