@@ -6650,10 +6650,12 @@
   {
     "post_name": "tagesereignisse_2026-12-03",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-03T23:03:00+01:00",
     "claimed_by": "Surface4RA-53484-7959bd2f",
-    "claimed_at": "2026-12-03T22:06:57.885675+00:00"
+    "claimed_at": "2026-12-03T22:06:57.885675+00:00",
+    "published_at": "2026-12-03T22:07:14.499528+00:00",
+    "media_id": "18065462087639822"
   },
   {
     "post_name": "aktiencheck_2026-12-03",
