@@ -1,0 +1,51 @@
+{
+  "eyebrow": "MARKTUPDATE",
+  "hook": "Bitcoin *-9 %*, Cybersecurity-Aktien *+10 bis +18 %*.",
+  "hook_sub": "Was am Donnerstag an den Märkten passiert ist -- nur Zahlen und berichtete Fakten.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Was *berichtet* wurde.",
+      "body": "Laut Berichten warnten NSA, CISA und das Cyber-Büro des Weißen Hauses gemeinsam vor Risiken für Verschlüsselung durch künftige Quantencomputer. Die Behörden sagten demnach, es gebe keine unmittelbare, breite Bedrohung heutiger Verfahren."
+    },
+    {
+      "type": "stats",
+      "headline": "*Cybersecurity*-Aktien.",
+      "stats": [
+        ["F5", "391,90 USD", "+18,1%", "green"],
+        ["Zscaler", "302,75 USD", "+14,3%", "green"],
+        ["Palo Alto", "461,91 USD", "+14,2%", "green"],
+        ["CrowdStrike", "271,62 USD", "+13,5%", "green"]
+      ],
+      "note": "Veränderung zum Vortagesschluss, Schlusskurse 3.12. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "stats",
+      "headline": "*Bitcoin* und Krypto-Werte.",
+      "stats": [
+        ["Strategy (MSTR)", "70,96 USD", "-15,5%", "red"],
+        ["Coinbase", "97,38 USD", "-9,9%", "red"],
+        ["Circle", "45,61 USD", "-9,5%", "red"],
+        ["Bitcoin", "53.525 USD", "-9,1%", "red"]
+      ],
+      "note": "Veränderung zum Vortag. Bitcoin: Tageswerte 2.12. zu 3.12."
+    },
+    {
+      "type": "text",
+      "headline": "Warum *Bitcoin* betroffen ist.",
+      "body": "Bitcoin wird durch Kryptografie abgesichert. Ein ausreichend starker Quantencomputer könnte sie theoretisch irgendwann brechen. Das gilt laut Berichten als Hintergrund der Verkäufe."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *US-Indizes* am Donnerstag.",
+      "stats": [
+        ["Nasdaq", "24.773", "+0,34%", "green"],
+        ["S&P 500", "7.406", "+0,07%", "green"],
+        ["Dow Jones", "51.157", "-0,20%", "red"]
+      ],
+      "note": "Der Dow beendete damit eine Serie von Gewinntagen. Salesforce -4,9%, Nvidia -0,8%."
+    }
+  ],
+  "cta_headline": "Was *denkst* du darüber?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen und berichtete Fakten, keine Bewertung."
+}

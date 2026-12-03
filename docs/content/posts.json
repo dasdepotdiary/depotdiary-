@@ -1123,5 +1123,23 @@
     "excerpt": "Der Monat in Zahlen -- Schlusskurse 30.10. bis 30.11.",
     "cover": "assets/posts/marktupdate_november-bilanz/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_bitcoin-cybersecurity-03-12",
+    "title": "Bitcoin -9 %, Cybersecurity-Aktien +10 bis +18 %.",
+    "category": "marktupdate",
+    "date": "2026-12-03",
+    "excerpt": "Was am Donnerstag an den Märkten passiert ist -- nur Zahlen und berichtete Fakten.",
+    "cover": "assets/posts/marktupdate_bitcoin-cybersecurity-03-12/slide_1.webp",
+    "url": null
+  },
+  {
+    "id": "marktupdate_earnings-woche-03-12",
+    "title": "Die Zahlen der Woche: Marvell, Salesforce, Snowflake & Co.",
+    "category": "marktupdate",
+    "date": "2026-12-03",
+    "excerpt": "Was die Unternehmen berichtet haben -- ohne Bewertung.",
+    "cover": "assets/posts/marktupdate_earnings-woche-03-12/slide_1.webp",
+    "url": null
   }
 ]

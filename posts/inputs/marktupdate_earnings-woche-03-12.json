@@ -1,0 +1,44 @@
+{
+  "eyebrow": "EARNINGS",
+  "hook": "Die Zahlen der Woche: *Marvell, Salesforce, Snowflake & Co.*",
+  "hook_sub": "Was die Unternehmen berichtet haben -- ohne Bewertung.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Dienstag: *Marvell* und Okta.",
+      "body": "Marvell: Umsatz rund 3,16 Mrd. USD (+52%), davon Rechenzentren 2,65 Mrd. (+75%). Okta: Umsatz 834 Mio. USD (+12%)."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwoch: *Salesforce* und Snowflake.",
+      "body": "Salesforce: Umsatz rund 11,6 Mrd. USD (+13%), Prognose für das vierte Quartal 12,14 bis 12,29 Mrd. Snowflake: Produktumsatz 1,68 Mrd. USD (+45%)."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: *Kroger* und Dollar General.",
+      "body": "Kroger: Umsatz 34,9 Mrd. USD, vergleichbare Umsätze ohne Treibstoff +0,1%. Dollar General: Umsatz 11,1 Mrd. USD, vergleichbare Umsätze +3,1%."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *Aktien* seit Montag.",
+      "stats": [
+        ["Marvell", "161,45 USD", "+11,4%", "green"],
+        ["Okta", "232,17 USD", "+7,4%", "green"],
+        ["Kroger", "67,75 USD", "+1,0%", "green"],
+        ["Snowflake", "283,61 USD", "-2,6%", "red"]
+      ],
+      "note": "Schlusskurs 3.12. gegenüber Schlusskurs 30.11. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "stats",
+      "headline": "Und *weitere* Werte.",
+      "stats": [
+        ["Dollar General", "134,02 USD", "-2,9%", "red"],
+        ["Salesforce", "182,88 USD", "-5,5%", "red"]
+      ],
+      "note": "Salesforce schloss am Donnerstag 4,9% tiefer. Zahlen kamen am Mittwoch nach US-Börsenschluss."
+    }
+  ],
+  "cta_headline": "Welche Zahlen haben *dich* überrascht?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur berichtete Zahlen, keine Bewertung."
+}

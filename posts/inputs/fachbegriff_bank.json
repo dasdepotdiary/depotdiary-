@@ -143,5 +143,10 @@
     "term": "Kerninflation",
     "definition": "Die Inflationsrate ohne Nahrungsmittel und Energie. Diese Preise schwanken oft stark, ohne sie wird der Grundtrend besser sichtbar.",
     "example": "Im November lag die Kerninflation in Deutschland laut Destatis vorläufig bei 2,2 Prozent."
+  },
+  "2026-12-04": {
+    "term": "Arbeitsmarktbericht",
+    "definition": "Monatlicher US-Bericht über neu geschaffene Stellen und die Arbeitslosenquote. Er erscheint meist am ersten Freitag des Monats und wird an den Börsen genau beobachtet.",
+    "example": "Heute um 14:30 Uhr deutscher Zeit erscheint der Bericht für November."
   }
 }

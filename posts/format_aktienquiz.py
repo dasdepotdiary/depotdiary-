@@ -51,22 +51,22 @@ OWN_HANDLE = "@DASDEPOTDIARY"
 
 QUESTIONS = [
     {
-        "q": "Wie hoch war die deutsche Inflationsrate im November (vorläufig)?",
-        "options": ["1,6%", "2,6%", "3,6%"],
+        "q": "Wann erscheint heute der US-Arbeitsmarktbericht (deutsche Zeit)?",
+        "options": ["09:00 Uhr", "14:30 Uhr", "22:00 Uhr"],
         "correct": 1,
-        "explain": "Laut Destatis 2,6% zum Vorjahresmonat, nach 2,8% im Oktober.",
+        "explain": "Um 8:30 Uhr US-Ostküstenzeit, das ist 14:30 Uhr deutscher Zeit.",
     },
     {
-        "q": "Was wird bei der Kerninflation herausgerechnet?",
-        "options": ["Mieten und Löhne", "Autos und Reisen", "Nahrungsmittel und Energie"],
-        "correct": 2,
-        "explain": "Diese Preise schwanken oft besonders stark.",
-    },
-    {
-        "q": "Wie veränderten sich die Preise gegenüber Oktober?",
-        "options": ["Minus 0,5%", "Plus 0,5%", "Unverändert"],
+        "q": "Was nannten Berichte als Hintergrund der Bitcoin-Verkäufe am Donnerstag?",
+        "options": ["Eine Warnung zu Verschlüsselung", "Eine Zinsentscheidung der Fed", "Quartalszahlen von Nvidia"],
         "correct": 0,
-        "explain": "Zum Vormonat sanken sie um 0,5%, zum Vorjahresmonat stiegen sie um 2,6%.",
+        "explain": "Laut Berichten ging es um eine Behörden-Warnung zu Quantencomputern und Verschlüsselung.",
+    },
+    {
+        "q": "Wann tagt die US-Notenbank Fed das nächste Mal?",
+        "options": ["1. und 2. Dezember", "8. und 9. Dezember", "15. und 16. Dezember"],
+        "correct": 1,
+        "explain": "Die Fed-Sitzung ist für den 8. und 9. Dezember angesetzt.",
     },
 ]
 

@@ -58,16 +58,16 @@ def slide_tagesereignisse(events):
 
 def main():
     events = [
-        {"headline": "Montag: S&P 500 +0,65% auf 7.345, Nasdaq +1,45% auf 24.479, Dow +0,10% auf 50.824.",
-         "body": "Der DAX schloss 0,27% im Minus bei 25.374 Punkten."},
-        {"headline": "November beendet: Nasdaq -3,8%, S&P 500 -3,1%, Dow -1,8%, DAX -1,7%.",
-         "body": "Gerechnet vom Schlusskurs 30.10. bis 30.11."},
-        {"headline": "Deutschland: Inflation im November vorläufig 2,6%.",
-         "body": "Im Oktober waren es laut Destatis 2,8%."},
-        {"headline": "Nvidia heute +1,4% auf 152,55 USD.",
-         "body": "Auf Monatssicht steht ein Minus von 25,5%."},
-        {"headline": "Morgen: Eurozonen-Inflation, ISM Industrie, Zahlen von Marvell und Okta.",
-         "body": "Inflation um 11:00 Uhr, ISM-Index um 16:00 Uhr."},
+        {"headline": "Donnerstag: Nasdaq +0,34% auf 24.773, S&P 500 +0,07% auf 7.406, Dow -0,20% auf 51.157.",
+         "body": "Der DAX schloss 0,04% im Plus bei 25.813 Punkten."},
+        {"headline": "Bitcoin -9,1% auf 53.525 USD, Krypto-Aktien unter Druck.",
+         "body": "Laut Berichten nach einer Behörden-Warnung zu Verschlüsselung und Quantencomputern."},
+        {"headline": "Cybersecurity-Aktien gefragt: Palo Alto +14,2%, CrowdStrike +13,5%, Okta +10,4%.",
+         "body": "Schlusskurse, Veränderung zum Vortag."},
+        {"headline": "Salesforce -4,9% auf 182,88 USD, Nvidia -0,8% auf 150,57 USD.",
+         "body": "Salesforce hatte am Mittwoch Zahlen vorgelegt. Huang sagte vor einem Senatsausschuss aus."},
+        {"headline": "Morgen: US-Arbeitsmarktbericht um 14:30 Uhr.",
+         "body": "Kroger und Dollar General haben heute Quartalszahlen vorgelegt."},
     ]
     img = slide_tagesereignisse(events)
     img.save(TT_DIR / "slide_1.png")

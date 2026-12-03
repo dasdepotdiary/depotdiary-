@@ -251,21 +251,21 @@ def slide_stock(stock, idx, total):
 
 def main():
     stocks = [
-        {"name": "Marvell", "ticker": "MRVL", "price": 144.93, "change_pct": 3.12, "as_of": "30.11. Schluss", "pe": 44.46,
-         "forward_pe": 19.60, "peg": 7.93, "div_yield": 0.17, "earnings_growth": 50.0, "beta": 2.33,
-         "market_cap": "130,4 Mrd. USD", "volume": "30,6 Mio.", "week52_low": 70.69, "week52_high": 329.88,
-         "note": "Chip-Entwickler. Quartalszahlen am Dienstag nach US-Börsenschluss.",
-         "csv_path": DATA_DIR / "MRVL.csv", "accent": GREEN},
-        {"name": "Salesforce", "ticker": "CRM", "price": 193.58, "change_pct": -2.34, "as_of": "30.11. Schluss", "pe": 17.61,
-         "forward_pe": 12.07, "peg": 0.52, "div_yield": 0.89, "earnings_growth": 118.9, "beta": 1.23,
-         "market_cap": "159,3 Mrd. USD", "volume": "5,7 Mio.", "week52_low": 146.32, "week52_high": 269.11,
-         "note": "Software für Kundenverwaltung. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
-         "csv_path": DATA_DIR / "CRM.csv", "accent": OCHRE},
-        {"name": "Snowflake", "ticker": "SNOW", "price": 291.26, "change_pct": 5.42, "as_of": "30.11. Schluss", "pe": None,
-         "forward_pe": 94.24, "peg": None, "div_yield": 0, "earnings_growth": None, "beta": 1.32,
-         "market_cap": "102,8 Mrd. USD", "volume": "8,3 Mio.", "week52_low": 118.30, "week52_high": 384.56,
-         "note": "Cloud-Datenplattform. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
-         "csv_path": DATA_DIR / "SNOW.csv", "accent": CAT_TEAL},
+        {"name": "CrowdStrike", "ticker": "CRWD", "price": 271.62, "change_pct": 13.53, "as_of": "03.12. Schluss", "pe": None,
+         "forward_pe": 163.89, "peg": None, "div_yield": 0, "earnings_growth": None, "beta": 1.15,
+         "market_cap": "279,9 Mrd. USD", "volume": "22,1 Mio.", "week52_low": 85.68, "week52_high": 286.99,
+         "note": "Cybersecurity-Software. Der Kurs lag am Donnerstag nach Berichten über eine Verschlüsselungs-Warnung deutlich im Plus.",
+         "csv_path": DATA_DIR / "CRWD.csv", "accent": GREEN},
+        {"name": "Palo Alto Networks", "ticker": "PANW", "price": 461.91, "change_pct": 14.17, "as_of": "03.12. Schluss", "pe": None,
+         "forward_pe": 93.84, "peg": 13.55, "div_yield": 0, "earnings_growth": 21.3, "beta": 0.97,
+         "market_cap": "379,2 Mrd. USD", "volume": "19,4 Mio.", "week52_low": 139.57, "week52_high": 474.28,
+         "note": "Netzwerk- und Cybersecurity-Anbieter. Veränderung zum Vortag: Schlusskurse.",
+         "csv_path": DATA_DIR / "PANW.csv", "accent": OCHRE},
+        {"name": "Okta", "ticker": "OKTA", "price": 232.17, "change_pct": 10.38, "as_of": "03.12. Schluss", "pe": 139.86,
+         "forward_pe": 52.99, "peg": 1.12, "div_yield": 0, "earnings_growth": None, "beta": 0.70,
+         "market_cap": "40,6 Mrd. USD", "volume": "6,0 Mio.", "week52_low": 62.66, "week52_high": 244.99,
+         "note": "Identitäts-Sicherheit. Quartalszahlen am Dienstag: Umsatz 834 Mio. USD (+12%).",
+         "csv_path": DATA_DIR / "OKTA.csv", "accent": CAT_TEAL},
     ]
     for i, stock in enumerate(stocks, start=1):
         img = slide_stock(stock, i, len(stocks))
