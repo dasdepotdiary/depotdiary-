@@ -6660,10 +6660,17 @@
   {
     "post_name": "aktiencheck_2026-12-03",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-03T23:04:00+01:00",
     "claimed_by": "Surface4RA-53484-7959bd2f",
-    "claimed_at": "2026-12-03T22:07:17.616041+00:00"
+    "claimed_at": "2026-12-03T22:07:17.616041+00:00",
+    "published_at": "2026-12-03T22:08:03.859918+00:00",
+    "media_id": "17969411081980278",
+    "media_ids": [
+      "17969411081980278",
+      "18116954705270008",
+      "18198187987397640"
+    ]
   },
   {
     "post_name": "heuteagenda_2026-12-04",
