@@ -6747,9 +6747,11 @@
   {
     "post_name": "zitat_2026-12-04b",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-04T17:00:00+01:00",
     "claimed_by": "runnervm5g69j-2446-9da5fac3",
-    "claimed_at": "2026-12-04T21:55:58.843505+00:00"
+    "claimed_at": "2026-12-04T21:55:58.843505+00:00",
+    "published_at": "2026-12-04T21:56:39.698710+00:00",
+    "media_id": "18102404924220691"
   }
 ]
