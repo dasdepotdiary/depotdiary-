@@ -6717,10 +6717,12 @@
   {
     "post_name": "zitat_2026-12-04",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-04T09:00:00+01:00",
     "claimed_by": "ip-10-0-133-161-2384-0a711406",
-    "claimed_at": "2026-12-04T13:59:42.002393+00:00"
+    "claimed_at": "2026-12-04T13:59:42.002393+00:00",
+    "published_at": "2026-12-04T13:59:50.518985+00:00",
+    "media_id": "18095700425197858"
   },
   {
     "post_name": "format_aktienquiz_2026-12-04",
