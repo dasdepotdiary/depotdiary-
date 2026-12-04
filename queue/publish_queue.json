@@ -6685,8 +6685,10 @@
   {
     "post_name": "fachbegriff_2026-12-04",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-04T07:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-04T07:00:00+01:00",
+    "claimed_by": "ip-10-0-133-161-2384-0a711406",
+    "claimed_at": "2026-12-04T13:57:38.120220+00:00"
   },
   {
     "post_name": "marktupdate_earnings-woche-03-12",
