@@ -6695,12 +6695,14 @@
   {
     "post_name": "marktupdate_earnings-woche-03-12",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-04T08:00:00+01:00",
     "slide_count": 7,
     "caption": "Die Zahlen der Woche: Marvell, Salesforce, Snowflake, Okta, Kroger, Dollar General.\n\n• Marvell: Umsatz ca. 3,16 Mrd. USD (+52 %)\n• Salesforce: Umsatz ca. 11,6 Mrd. USD (+13 %)\n• Snowflake: Produktumsatz 1,68 Mrd. USD (+45 %)\n• Okta: Umsatz 834 Mio. USD (+12 %)\n• Kroger: vergleichbare Umsätze ohne Treibstoff +0,1 %\n• Dollar General: vergleichbare Umsätze +3,1 %\n\nWelche Zahlen haben dich überrascht? 👇\n\nQuellen: Unternehmensmitteilungen, Yahoo Finance. Keine Anlageberatung -- nur berichtete Zahlen, keine Bewertung.\n\n#depotdiary #earnings #quartalszahlen #salesforce #marvell #finanzen",
     "claimed_by": "ip-10-0-133-161-2384-0a711406",
-    "claimed_at": "2026-12-04T13:58:17.727748+00:00"
+    "claimed_at": "2026-12-04T13:58:17.727748+00:00",
+    "published_at": "2026-12-04T13:59:00.464608+00:00",
+    "media_id": "18002333820030169"
   },
   {
     "post_name": "story_post_ankuendigung_earnings_dez03",
