@@ -6777,10 +6777,12 @@
   {
     "post_name": "marktupdate_wochenrueckblick-07-12",
     "action": "carousel",
-    "status": "pending",
+    "status": "claiming",
     "fire_at": "2026-12-07T01:45:00+01:00",
     "slide_count": 7,
-    "caption": "Die letzte Börsenwoche: Bitcoin −24 %, Nvidia −8 %.\n\n• DAX +1,9 % · Nasdaq +0,2 % · S&P 500 und Dow nahezu unverändert\n• US-Jobbericht: −6.000 Stellen, Arbeitslosenquote 4,0 %\n• Nvidia am Freitag −7,8 %\n• Gold +4,0 %\n\nWie war deine Woche? 👇\n\nSchlusskurse 27.11. bis 4.12., Quellen: Yahoo Finance, BLS, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #wochenrueckblick #bitcoin #nvidia #finanzen"
+    "caption": "Die letzte Börsenwoche: Bitcoin −24 %, Nvidia −8 %.\n\n• DAX +1,9 % · Nasdaq +0,2 % · S&P 500 und Dow nahezu unverändert\n• US-Jobbericht: −6.000 Stellen, Arbeitslosenquote 4,0 %\n• Nvidia am Freitag −7,8 %\n• Gold +4,0 %\n\nWie war deine Woche? 👇\n\nSchlusskurse 27.11. bis 4.12., Quellen: Yahoo Finance, BLS, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #wochenrueckblick #bitcoin #nvidia #finanzen",
+    "claimed_by": "Surface4RA-30700-72d3e66f",
+    "claimed_at": "2026-12-07T00:46:13.678059+00:00"
   },
   {
     "post_name": "story_post_ankuendigung_rueckblick_dez07",
