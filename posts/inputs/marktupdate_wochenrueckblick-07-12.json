@@ -1,0 +1,46 @@
+{
+  "eyebrow": "WOCHENRÜCKBLICK",
+  "hook": "Die letzte Börsenwoche: *Bitcoin -24 %, Nvidia -8 %*.",
+  "hook_sub": "Was vom 30.11. bis 4.12. passiert ist.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Wochenbilanz* der Indizes.",
+      "stats": [
+        ["DAX", "25.917,05", "+1,87%", "green"],
+        ["Nasdaq", "24.186,78", "+0,24%", "green"],
+        ["S&P 500", "7.297,07", "-0,01%", "red"],
+        ["Dow Jones", "50.760,79", "-0,03%", "red"]
+      ],
+      "note": "Schlusskurse 27.11. bis 4.12. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: *Bitcoin* unter Druck.",
+      "body": "Laut Berichten forderte die NSA Betreiber sensibler Regierungssysteme auf, schneller auf quantensichere Verschlüsselung umzustellen. Bitcoin fiel, Cybersecurity-Aktien stiegen deutlich."
+    },
+    {
+      "type": "text",
+      "headline": "Freitag: der *US-Jobbericht*.",
+      "body": "Im November gingen 6.000 Stellen verloren, die Statistikbehörde nennt das im Wesentlichen unverändert. Die Arbeitslosenquote lag bei 4,0%. September und Oktober wurden zusammen um 78.000 nach unten korrigiert."
+    },
+    {
+      "type": "text",
+      "headline": "Freitag: *Nvidia* -7,8%.",
+      "body": "Die Aktie schloss bei 138,81 USD. Laut Berichten reichte Nvidia den Quartalsbericht nicht fristgerecht bei der US-Börsenaufsicht ein. Der Nasdaq verlor an diesem Tag 2,4%."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *Woche* bei Einzelwerten.",
+      "stats": [
+        ["Bitcoin", "45.358 USD", "-24,2%", "red"],
+        ["Nvidia", "138,81 USD", "-7,8%", "red"],
+        ["VIX", "von 23,81 auf 21,67", "-9,0%", "red"],
+        ["Gold", "3.783 USD", "+4,0%", "green"]
+      ],
+      "note": "Gegenüber 27.11. Bitcoin: Tageswert 4.12. Gold: Future."
+    }
+  ],
+  "cta_headline": "Wie war *deine* Woche?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen und berichtete Fakten, keine Bewertung."
+}

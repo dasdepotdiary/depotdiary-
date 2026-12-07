@@ -251,21 +251,21 @@ def slide_stock(stock, idx, total):
 
 def main():
     stocks = [
-        {"name": "CrowdStrike", "ticker": "CRWD", "price": 271.62, "change_pct": 13.53, "as_of": "03.12. Schluss", "pe": None,
-         "forward_pe": 163.89, "peg": None, "div_yield": 0, "earnings_growth": None, "beta": 1.15,
-         "market_cap": "279,9 Mrd. USD", "volume": "22,1 Mio.", "week52_low": 85.68, "week52_high": 286.99,
-         "note": "Cybersecurity-Software. Der Kurs lag am Donnerstag nach Berichten über eine Verschlüsselungs-Warnung deutlich im Plus.",
-         "csv_path": DATA_DIR / "CRWD.csv", "accent": GREEN},
-        {"name": "Palo Alto Networks", "ticker": "PANW", "price": 461.91, "change_pct": 14.17, "as_of": "03.12. Schluss", "pe": None,
-         "forward_pe": 93.84, "peg": 13.55, "div_yield": 0, "earnings_growth": 21.3, "beta": 0.97,
-         "market_cap": "379,2 Mrd. USD", "volume": "19,4 Mio.", "week52_low": 139.57, "week52_high": 474.28,
-         "note": "Netzwerk- und Cybersecurity-Anbieter. Veränderung zum Vortag: Schlusskurse.",
-         "csv_path": DATA_DIR / "PANW.csv", "accent": OCHRE},
-        {"name": "Okta", "ticker": "OKTA", "price": 232.17, "change_pct": 10.38, "as_of": "03.12. Schluss", "pe": 139.86,
-         "forward_pe": 52.99, "peg": 1.12, "div_yield": 0, "earnings_growth": None, "beta": 0.70,
-         "market_cap": "40,6 Mrd. USD", "volume": "6,0 Mio.", "week52_low": 62.66, "week52_high": 244.99,
-         "note": "Identitäts-Sicherheit. Quartalszahlen am Dienstag: Umsatz 834 Mio. USD (+12%).",
-         "csv_path": DATA_DIR / "OKTA.csv", "accent": CAT_TEAL},
+        {"name": "Broadcom", "ticker": "AVGO", "price": 317.18, "change_pct": -7.82, "as_of": "04.12. Schluss", "pe": 40.51,
+         "forward_pe": 16.46, "peg": 1.04, "div_yield": 0.82, "earnings_growth": None, "beta": 1.50,
+         "market_cap": "1,51 Bio. USD", "volume": "28,2 Mio.", "week52_low": 278.00, "week52_high": 495.00,
+         "note": "Chips und Software. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "AVGO.csv", "accent": GREEN},
+        {"name": "Adobe", "ticker": "ADBE", "price": 218.60, "change_pct": 0.36, "as_of": "04.12. Schluss", "pe": 12.21,
+         "forward_pe": 7.95, "peg": 1.48, "div_yield": 0, "earnings_growth": 10.5, "beta": 1.39,
+         "market_cap": "85,1 Mrd. USD", "volume": "4,6 Mio.", "week52_low": 190.12, "week52_high": 362.71,
+         "note": "Software für Kreative. Quartalszahlen am Mittwoch nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "ADBE.csv", "accent": OCHRE},
+        {"name": "Costco", "ticker": "COST", "price": 1105.04, "change_pct": 0.89, "as_of": "04.12. Schluss", "pe": 53.23,
+         "forward_pe": 44.10, "peg": 4.06, "div_yield": 0.53, "earnings_growth": 15.0, "beta": 0.82,
+         "market_cap": "489,7 Mrd. USD", "volume": "2,4 Mio.", "week52_low": 844.06, "week52_high": 1123.67,
+         "note": "Großhandel mit Mitgliedschaft. Quartalszahlen am Donnerstag nach US-Börsenschluss.",
+         "csv_path": DATA_DIR / "COST.csv", "accent": CAT_TEAL},
     ]
     for i, stock in enumerate(stocks, start=1):
         img = slide_stock(stock, i, len(stocks))

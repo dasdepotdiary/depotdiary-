@@ -51,22 +51,22 @@ OWN_HANDLE = "@DASDEPOTDIARY"
 
 QUESTIONS = [
     {
-        "q": "Wann erscheint heute der US-Arbeitsmarktbericht (deutsche Zeit)?",
-        "options": ["09:00 Uhr", "14:30 Uhr", "22:00 Uhr"],
-        "correct": 1,
-        "explain": "Um 8:30 Uhr US-Ostküstenzeit, das ist 14:30 Uhr deutscher Zeit.",
+        "q": "Wie veränderte sich die Zahl der US-Stellen im November?",
+        "options": ["+80.000", "+250.000", "-6.000"],
+        "correct": 2,
+        "explain": "Es gingen 6.000 Stellen verloren. Die Arbeitslosenquote lag bei 4,0%.",
     },
     {
-        "q": "Was nannten Berichte als Hintergrund der Bitcoin-Verkäufe am Donnerstag?",
-        "options": ["Eine Warnung zu Verschlüsselung", "Eine Zinsentscheidung der Fed", "Quartalszahlen von Nvidia"],
+        "q": "An welchem Tag gibt die Fed ihre Zinsentscheidung bekannt?",
+        "options": ["Mittwoch", "Montag", "Freitag"],
         "correct": 0,
-        "explain": "Laut Berichten ging es um eine Behörden-Warnung zu Quantencomputern und Verschlüsselung.",
+        "explain": "Am Mittwoch um 20:00 Uhr deutscher Zeit.",
     },
     {
-        "q": "Wann tagt die US-Notenbank Fed das nächste Mal?",
-        "options": ["1. und 2. Dezember", "8. und 9. Dezember", "15. und 16. Dezember"],
+        "q": "Was zeigt der Dot-Plot der Fed?",
+        "options": ["Aktienkurse", "Zins-Einschätzungen der Mitglieder", "Inflationsdaten"],
         "correct": 1,
-        "explain": "Die Fed-Sitzung ist für den 8. und 9. Dezember angesetzt.",
+        "explain": "Jeder Punkt steht für die Einschätzung eines Mitglieds zum Leitzins.",
     },
 ]
 

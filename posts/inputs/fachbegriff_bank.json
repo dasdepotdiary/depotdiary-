@@ -148,5 +148,10 @@
     "term": "Arbeitsmarktbericht",
     "definition": "Monatlicher US-Bericht über neu geschaffene Stellen und die Arbeitslosenquote. Er erscheint meist am ersten Freitag des Monats und wird an den Börsen genau beobachtet.",
     "example": "Heute um 14:30 Uhr deutscher Zeit erscheint der Bericht für November."
+  },
+  "2026-12-07": {
+    "term": "Dot-Plot",
+    "definition": "Eine Grafik der US-Notenbank: Jeder Punkt zeigt, wo ein Mitglied den Leitzins zum Ende eines Jahres sieht. Es sind Einschätzungen, keine Zusagen.",
+    "example": "Mit der Zinsentscheidung am Mittwoch veröffentlicht die Fed neue Projektionen."
   }
 }

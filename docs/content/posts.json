@@ -1141,5 +1141,23 @@
     "excerpt": "Was die Unternehmen berichtet haben -- ohne Bewertung.",
     "cover": "assets/posts/marktupdate_earnings-woche-03-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenrueckblick-07-12",
+    "title": "Die letzte Börsenwoche: Bitcoin -24 %, Nvidia -8 %.",
+    "category": "marktupdate",
+    "date": "2026-12-07",
+    "excerpt": "Was vom 30.11. bis 4.12. passiert ist.",
+    "cover": "assets/posts/marktupdate_wochenrueckblick-07-12/slide_1.webp",
+    "url": null
+  },
+  {
+    "id": "marktupdate_wochenausblick-07-12",
+    "title": "Das wird die Fed-Woche.",
+    "category": "marktupdate",
+    "date": "2026-12-07",
+    "excerpt": "Ausgewählte Termine vom 7. bis 11. Dezember -- ohne Prognose.",
+    "cover": "assets/posts/marktupdate_wochenausblick-07-12/slide_1.webp",
+    "url": null
   }
 ]

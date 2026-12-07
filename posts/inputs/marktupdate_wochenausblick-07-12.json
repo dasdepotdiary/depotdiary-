@@ -1,0 +1,34 @@
+{
+  "eyebrow": "WOCHENAUSBLICK",
+  "hook": "Das wird die *Fed-Woche*.",
+  "hook_sub": "Ausgewählte Termine vom 7. bis 11. Dezember -- ohne Prognose.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Dienstag: die *Fed* tagt.",
+      "body": "Die US-Notenbank beginnt ihre zweitägige Sitzung zu den Leitzinsen."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwoch: *Zinsentscheidung*.",
+      "body": "Um 20:00 Uhr deutscher Zeit gibt die Fed ihren Beschluss und neue Projektionen bekannt, um 20:30 Uhr folgt die Pressekonferenz."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwochabend: *Broadcom* und Adobe.",
+      "body": "Beide Unternehmen legen nach US-Börsenschluss Quartalszahlen vor."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: *Inflation*.",
+      "body": "Um 14:30 Uhr erscheinen die US-Verbraucherpreise für November. In Deutschland folgen die endgültigen Inflationszahlen."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstagabend: *Costco*.",
+      "body": "Der US-Händler berichtet nach Börsenschluss."
+    }
+  ],
+  "cta_headline": "Welcher Termin interessiert *dich*?",
+  "cta_body": "Schreib es in die Kommentare. Alle Uhrzeiten in deutscher Zeit. Keine Anlageberatung -- nur Termine, keine Prognose."
+}
