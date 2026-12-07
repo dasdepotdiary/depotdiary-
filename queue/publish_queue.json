@@ -6817,5 +6817,18 @@
     "action": "story",
     "status": "pending",
     "fire_at": "2026-12-07T17:00:00+01:00"
+  },
+  {
+    "post_name": "reel_fedwoche_2026-12-07",
+    "action": "reel",
+    "status": "pending",
+    "fire_at": "2026-12-07T18:00:00+01:00",
+    "caption": "Die Fed-Woche in 30 Sekunden 🏦\n\n• Di: Die US-Notenbank beginnt ihre Sitzung\n• Mi 20:00 Uhr: Zinsentscheidung, danach Broadcom und Adobe\n• Do 14:30 Uhr: US-Inflation, abends Costco\n• Letzte Woche: Bitcoin rund −24 %\n\nWelcher Termin interessiert dich? 👇\n\nStimme: KI-generiert. Deutsche Zeit, keine Prognose. Keine Anlageberatung.\n\n#fed #zinsen #börse #inflation #finanzen #depotdiary"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_fedwoche_dez07",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-07T18:10:00+01:00"
   }
 ]
