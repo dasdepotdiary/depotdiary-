@@ -6777,68 +6777,78 @@
   {
     "post_name": "marktupdate_wochenrueckblick-07-12",
     "action": "carousel",
-    "status": "claiming",
+    "status": "cancelled",
     "fire_at": "2026-12-07T01:45:00+01:00",
     "slide_count": 7,
     "caption": "Die letzte Börsenwoche: Bitcoin −24 %, Nvidia −8 %.\n\n• DAX +1,9 % · Nasdaq +0,2 % · S&P 500 und Dow nahezu unverändert\n• US-Jobbericht: −6.000 Stellen, Arbeitslosenquote 4,0 %\n• Nvidia am Freitag −7,8 %\n• Gold +4,0 %\n\nWie war deine Woche? 👇\n\nSchlusskurse 27.11. bis 4.12., Quellen: Yahoo Finance, BLS, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #wochenrueckblick #bitcoin #nvidia #finanzen",
     "claimed_by": "Surface4RA-30700-72d3e66f",
-    "claimed_at": "2026-12-07T00:46:13.678059+00:00"
+    "claimed_at": "2026-12-07T00:46:13.678059+00:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "story_post_ankuendigung_rueckblick_dez07",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "zitat_2026-12-07",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "marktupdate_wochenausblick-07-12",
     "action": "carousel",
-    "status": "pending",
+    "status": "cancelled",
     "fire_at": "2026-12-07T01:45:00+01:00",
     "slide_count": 7,
-    "caption": "Das wird die Fed-Woche.\n\n• Di: Fed-Sitzung beginnt\n• Mi: Zinsentscheidung (20:00 Uhr), danach Broadcom und Adobe\n• Do: US-Inflation (14:30 Uhr), abends Costco\n\nWelcher Termin interessiert dich? 👇\n\nDeutsche Zeit. Ausgewählte Termine, keine Prognose. Keine Anlageberatung.\n\n#depotdiary #wochenausblick #fed #zinsen #inflation #finanzen"
+    "caption": "Das wird die Fed-Woche.\n\n• Di: Fed-Sitzung beginnt\n• Mi: Zinsentscheidung (20:00 Uhr), danach Broadcom und Adobe\n• Do: US-Inflation (14:30 Uhr), abends Costco\n\nWelcher Termin interessiert dich? 👇\n\nDeutsche Zeit. Ausgewählte Termine, keine Prognose. Keine Anlageberatung.\n\n#depotdiary #wochenausblick #fed #zinsen #inflation #finanzen",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "story_post_ankuendigung_ausblick_dez07",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "format_aktienquiz_2026-12-07",
     "action": "story_sequence",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "aktiencheck_2026-12-07",
     "action": "story_sequence",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "zitat_2026-12-07b",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "reel_fedwoche_2026-12-07",
     "action": "reel",
-    "status": "pending",
+    "status": "cancelled",
     "fire_at": "2026-12-07T01:45:00+01:00",
-    "caption": "Die Fed-Woche in 30 Sekunden 🏦\n\n• Di: Die US-Notenbank beginnt ihre Sitzung\n• Mi 20:00 Uhr: Zinsentscheidung, danach Broadcom und Adobe\n• Do 14:30 Uhr: US-Inflation, abends Costco\n• Letzte Woche: Bitcoin rund −24 %\n\nWelcher Termin interessiert dich? 👇\n\nStimme: KI-generiert. Deutsche Zeit, keine Prognose. Keine Anlageberatung.\n\n#fed #zinsen #börse #inflation #finanzen #depotdiary"
+    "caption": "Die Fed-Woche in 30 Sekunden 🏦\n\n• Di: Die US-Notenbank beginnt ihre Sitzung\n• Mi 20:00 Uhr: Zinsentscheidung, danach Broadcom und Adobe\n• Do 14:30 Uhr: US-Inflation, abends Costco\n• Letzte Woche: Bitcoin rund −24 %\n\nWelcher Termin interessiert dich? 👇\n\nStimme: KI-generiert. Deutsche Zeit, keine Prognose. Keine Anlageberatung.\n\n#fed #zinsen #börse #inflation #finanzen #depotdiary",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   },
   {
     "post_name": "story_post_ankuendigung_reel_fedwoche_dez07",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "cancelled",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "note": "vom Nutzer gestoppt 7.12. 01:4x"
   }
 ]
