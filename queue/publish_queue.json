@@ -6854,12 +6854,14 @@
   {
     "post_name": "marktupdate_montag-07-12",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-08T00:45:00+01:00",
     "slide_count": 6,
     "caption": "Montag an der Börse: Tesla −10 %, Nvidia −6 %.\n\n• Nasdaq −1,5 % · S&P 500 −1,0 % · Dow −0,7 % · DAX −0,5 %\n• Tesla: Gespräche über einen Zusammenschluss mit SpaceX ohne Einigung beendet\n• Nvidia: Quartalsbericht laut Berichten verspätet\n• Mittwoch, 20:00 Uhr: Zinsentscheidung der US-Notenbank\n\nWas beschäftigt dich gerade mehr: Tech oder die Fed? 👇\n\nSchlusskurse 7.12., Quellen: Yahoo Finance, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #tesla #nvidia #fed #finanzen",
     "claimed_by": "Surface4RA-22488-a63535db",
-    "claimed_at": "2026-12-07T23:50:05.672382+00:00"
+    "claimed_at": "2026-12-07T23:50:05.672382+00:00",
+    "published_at": "2026-12-07T23:51:20.739117+00:00",
+    "media_id": "18019889477995797"
   },
   {
     "post_name": "tagesereignisse_2026-12-07",
