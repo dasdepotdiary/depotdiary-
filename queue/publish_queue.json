@@ -6850,5 +6850,43 @@
     "status": "cancelled",
     "fire_at": "2026-12-07T01:45:00+01:00",
     "note": "vom Nutzer gestoppt 7.12. 01:4x"
+  },
+  {
+    "post_name": "marktupdate_montag-07-12",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-12-08T00:45:00+01:00",
+    "slide_count": 6,
+    "caption": "Montag an der Börse: Tesla −10 %, Nvidia −6 %.\n\n• Nasdaq −1,5 % · S&P 500 −1,0 % · Dow −0,7 % · DAX −0,5 %\n• Tesla: Gespräche über einen Zusammenschluss mit SpaceX ohne Einigung beendet\n• Nvidia: Quartalsbericht laut Berichten verspätet\n• Mittwoch, 20:00 Uhr: Zinsentscheidung der US-Notenbank\n\nWas beschäftigt dich gerade mehr: Tech oder die Fed? 👇\n\nSchlusskurse 7.12., Quellen: Yahoo Finance, Medienberichte. Keine Anlageberatung.\n\n#depotdiary #boerse #tesla #nvidia #fed #finanzen"
+  },
+  {
+    "post_name": "tagesereignisse_2026-12-07",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-08T00:46:00+01:00"
+  },
+  {
+    "post_name": "heuteagenda_2026-12-08",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-08T07:00:00+01:00"
+  },
+  {
+    "post_name": "fachbegriff_2026-12-08",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-08T09:00:00+01:00"
+  },
+  {
+    "post_name": "zitat_2026-12-08",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-08T12:00:00+01:00"
+  },
+  {
+    "post_name": "aktiencheck_2026-12-08",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-08T16:00:00+01:00"
   }
 ]
