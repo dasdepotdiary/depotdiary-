@@ -6757,8 +6757,10 @@
   {
     "post_name": "heuteagenda_2026-12-07",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-07T01:45:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-07T01:45:00+01:00",
+    "claimed_by": "Surface4RA-30700-72d3e66f",
+    "claimed_at": "2026-12-07T00:45:33.326948+00:00"
   },
   {
     "post_name": "fachbegriff_2026-12-07",
