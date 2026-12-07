@@ -153,5 +153,10 @@
     "term": "Dot-Plot",
     "definition": "Eine Grafik der US-Notenbank: Jeder Punkt zeigt, wo ein Mitglied den Leitzins zum Ende eines Jahres sieht. Es sind Einschätzungen, keine Zusagen.",
     "example": "Mit der Zinsentscheidung am Mittwoch veröffentlicht die Fed neue Projektionen."
+  },
+  "2026-12-08": {
+    "term": "10-Q (Quartalsbericht)",
+    "definition": "Der Quartalsbericht, den börsennotierte US-Unternehmen bei der Börsenaufsicht SEC einreichen. Er enthält Zahlen, Risiken und Angaben zu internen Kontrollen.",
+    "example": "Wird die Frist nicht eingehalten, muss das Unternehmen die Verspätung bei der SEC anzeigen."
   }
 }

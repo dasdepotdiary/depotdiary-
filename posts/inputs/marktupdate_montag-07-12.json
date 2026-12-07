@@ -1,0 +1,41 @@
+{
+  "eyebrow": "BÖRSE AM MONTAG",
+  "hook": "Montag: *Tesla -10%* und *Nvidia -6%*.",
+  "hook_sub": "Die Zahlen und die berichteten Hintergründe vom 7.12.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die Indizes am *Montag*.",
+      "stats": [
+        ["Nasdaq", "23.826,04", "-1,49%", "red"],
+        ["S&P 500", "7.222,54", "-1,02%", "red"],
+        ["Dow Jones", "50.420,61", "-0,67%", "red"],
+        ["DAX", "25.799,36", "-0,45%", "red"]
+      ],
+      "note": "Schlusskurse 7.12., Veränderung zum Freitag. Quellen: Yahoo Finance, Medienberichte."
+    },
+    {
+      "type": "text",
+      "headline": "*Tesla* beendet Gespräche mit SpaceX.",
+      "body": "Laut Pflichtmitteilung konnten sich die zuständigen Ausschüsse nicht auf die Bedingungen eines Zusammenschlusses einigen, unter anderem bei der Bewertung. Die Aktie schloss 10,4% tiefer bei 368,12 USD."
+    },
+    {
+      "type": "text",
+      "headline": "*Nvidia*: Quartalsbericht verspätet.",
+      "body": "Nvidia hat laut Berichten am Freitag mitgeteilt, den Quartalsbericht nicht fristgerecht einzureichen, und wesentliche Schwächen in internen Kontrollen gemeldet. Am Montag verlor die Aktie weitere 5,7%."
+    },
+    {
+      "type": "stats",
+      "headline": "*Chipwerte* und Gegenbewegung.",
+      "stats": [
+        ["Micron", "678,12 USD", "-6,73%", "red"],
+        ["AMD", "428,69 USD", "-4,98%", "red"],
+        ["Coinbase", "98,55 USD", "+7,92%", "green"],
+        ["Microsoft", "458,57 USD", "+1,90%", "green"]
+      ],
+      "note": "Schlusskurse 7.12. Quelle: Yahoo Finance."
+    }
+  ],
+  "cta_headline": "Am Mittwoch entscheidet die *Fed*.",
+  "cta_body": "20:00 Uhr deutscher Zeit. Folge für das Update. Keine Anlageberatung -- nur Zahlen und berichtete Fakten, keine Bewertung."
+}

@@ -1159,5 +1159,14 @@
     "excerpt": "Ausgewählte Termine vom 7. bis 11. Dezember -- ohne Prognose.",
     "cover": "assets/posts/marktupdate_wochenausblick-07-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_montag-07-12",
+    "title": "Montag: Tesla -10% und Nvidia -6%.",
+    "category": "marktupdate",
+    "date": "2026-12-08",
+    "excerpt": "Die Zahlen und die berichteten Hintergründe vom 7.12.",
+    "cover": "assets/posts/marktupdate_montag-07-12/slide_1.webp",
+    "url": null
   }
 ]
