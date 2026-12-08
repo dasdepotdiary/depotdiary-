@@ -6942,5 +6942,41 @@
     "status": "pending",
     "fire_at": "2026-12-09T18:05:00+01:00",
     "caption": "Für ein paar Minuten war VW das wertvollste Unternehmen der Welt. 👑\n\n2008 wetteten viele Profis auf fallende Kurse. Dann kam eine Meldung von Porsche, und plötzlich gab es mehr leer verkaufte Aktien als frei handelbare.\n\nKanntest du die Geschichte? 👇\n\nHistorisches Beispiel, Zahlen teils Schätzungen. Figur und Stimme computergeneriert. Keine Anlageberatung.\n\n#depotdiary #boerse #volkswagen #porsche #shortsqueeze #boersengeschichte #finanzwissen"
+  },
+  {
+    "post_name": "tagesereignisse_2026-12-08",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-09T00:11:00+01:00"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_barings",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-09T00:11:00+01:00"
+  },
+  {
+    "post_name": "heuteagenda_2026-12-09",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-09T07:00:00+01:00"
+  },
+  {
+    "post_name": "fachbegriff_2026-12-09",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-09T09:35:00+01:00"
+  },
+  {
+    "post_name": "aktiencheck_2026-12-09",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-09T14:00:00+01:00"
+  },
+  {
+    "post_name": "format_aktienquiz_2026-12-09",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-09T16:00:00+01:00"
   }
 ]
