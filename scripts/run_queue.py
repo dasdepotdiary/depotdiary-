@@ -9,7 +9,7 @@ dieses Skript staged nichts neu, es veroeffentlicht nur, was schon bereit ist.
 Queue-Eintrag-Schema (queue/publish_queue.json, Liste von Objekten):
   {
     "post_name": "erklaerstueck_xyz",
-    "action": "carousel" | "reel" | "story",
+    "action": "carousel" | "reel" | "story" | "story_sequence" | "story_video",
     "caption": "...",              (nicht noetig bei "story")
     "slide_count": 5,               (nur bei "carousel")
     "fire_at": "2026-08-18T20:30:00+02:00",
@@ -196,6 +196,32 @@ def publish_story(token, ig_id, base_url, entry) -> dict:
     return resp.json()
 
 
+def publish_story_video(token, ig_id, base_url, entry) -> dict:
+    name = entry["post_name"]
+    video_url = f"{base_url}/assets/posts_video/{name}/reel.mp4"
+    resp = _graph_post(f"{GRAPH_URL}/{ig_id}/media", {
+        "media_type": "STORIES", "video_url": video_url, "access_token": token,
+    })
+    container_id = resp.json()["id"]
+    start = time.time()
+    while time.time() - start < 180:
+        resp = requests.get(f"{GRAPH_URL}/{container_id}", params={
+            "fields": "status_code", "access_token": token,
+        })
+        status = resp.json().get("status_code")
+        if status == "FINISHED":
+            break
+        if status == "ERROR":
+            raise RuntimeError(f"Meta-Verarbeitung fehlgeschlagen: {resp.json()}")
+        time.sleep(8)
+    else:
+        raise RuntimeError("Timeout bei Video-Verarbeitung")
+    resp = _graph_post(f"{GRAPH_URL}/{ig_id}/media_publish", {
+        "creation_id": container_id, "access_token": token,
+    })
+    return resp.json()
+
+
 def publish_story_sequence(token, ig_id, base_url, entry) -> dict:
     name = entry["post_name"]
     story_dir = ROOT / "docs" / "assets" / "posts_9x16" / name
@@ -225,7 +251,7 @@ def publish_story_sequence(token, ig_id, base_url, entry) -> dict:
 
 DISPATCH = {
     "carousel": publish_carousel, "reel": publish_reel, "story": publish_story,
-    "story_sequence": publish_story_sequence,
+    "story_sequence": publish_story_sequence, "story_video": publish_story_video,
 }
 
 
