@@ -6946,10 +6946,12 @@
   {
     "post_name": "tagesereignisse_2026-12-08",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-09T00:11:00+01:00",
     "claimed_by": "Surface4RA-40320-355d2381",
-    "claimed_at": "2026-12-08T23:11:09.844118+00:00"
+    "claimed_at": "2026-12-08T23:11:09.844118+00:00",
+    "published_at": "2026-12-08T23:11:24.718624+00:00",
+    "media_id": "18347812396275401"
   },
   {
     "post_name": "story_post_ankuendigung_reel_barings",
