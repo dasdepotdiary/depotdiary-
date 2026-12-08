@@ -35,7 +35,7 @@ const scene = t=>{let k=0;for(let i=0;i<S.length;i++) if(t>=S[i].s-0.18) k=i; re
 // Zeitpunkt eines Wortes in Satz k (Teilstring)
 const wt = (k,sub,fallback=0)=>{const w=S[k].words.find(w=>w.w.toLowerCase().includes(sub.toLowerCase()));return w?w.s:S[k].s+fallback};
 
-const ACCENT = [C.gold,C.red,C.red,C.blue,C.gold,C.mint,C.red,C.red,C.mint,C.red,C.blue,C.mint];
+let ACCENT = [C.gold,C.red,C.red,C.blue,C.gold,C.mint,C.red,C.red,C.mint,C.red,C.blue,C.mint];
 
 // ---------- Hintergrund ----------
 function background(t,k){
@@ -78,7 +78,7 @@ function mouthState(t){
   const amp=clamp(envAt(t)*1.5);
   return {o:(o/n)*clamp(amp*1.7), w:w/n};
 }
-const MOOD = ['wow','smirk','serious','explain','wow','explain','wow','serious','wow','serious','explain','happy'];
+let MOOD = ['wow','smirk','serious','explain','wow','explain','wow','serious','wow','serious','explain','happy'];
 
 function avatar(t,k){
   const acc=ACCENT[k], mood=MOOD[k];
@@ -87,7 +87,7 @@ function avatar(t,k){
   const bob=Math.sin(t*2.1)*5 - amp*9;
   const tilt=Math.sin(t*0.9)*0.028 + Math.sin(t*2.3)*0.008 + (mood==='smirk'?.045:0);
   const enter=eo(t/0.5);
-  const hits=[0,wt(4,'74'),wt(5,'Frei'),wt(6,'12'),wt(8,'1000')+.45,wt(9,'20'),S[11].s];
+  const hits=HITS();
   let punch=0;for(const h of hits){const d=t-h;if(d>=0&&d<.7)punch=Math.max(punch,Math.sin(clamp(d/.7)*Math.PI))}
   x.save();x.translate(540,1565+(1-enter)*90-punch*14);x.scale(1.06+.065*punch,1.06+.065*punch);
 
@@ -239,7 +239,7 @@ function linePath(pts,p,col,wid){
   x.stroke();x.fillStyle='#fff';x.beginPath();x.arc(end[0],end[1],wid*.9,0,7);x.fill();x.restore();return end;
 }
 
-const SC = [
+let SC = [
  // 0 Hook
  (t,u)=>{
   pop(540,330,1,()=>txt('FÜR EIN PAAR MINUTEN',540,330,52,C.gold,{stroke:10}));
@@ -392,7 +392,7 @@ function captions(t){
   let lines=[[0,c.words.length]];
   if(total>940&&c.words.length>1){const m=Math.ceil(c.words.length/2);lines=[[0,m],[m,c.words.length]]}
   const p=clamp((t-c.s+.06)/.16);
-  x.translate(540,1128);x.scale(.9+.1*back(p),.9+.1*back(p));
+  x.translate(540,1098);x.scale(.9+.1*back(p),.9+.1*back(p));
   lines.forEach(([a,b],li)=>{
     let lw=widths.slice(a,b).reduce((q,r)=>q+r,0)+sp*(b-a-1);const sc=Math.min(1,960/lw);
     x.save();x.translate(0,(li-(lines.length-1)/2)*86);x.scale(sc,sc);let px=-lw/2;
@@ -410,11 +410,17 @@ function header(t){
   x.fillStyle='rgba(255,255,255,.14)';rr(60,96,960,10,5);x.fill();
   x.fillStyle=C.mint;rr(60,96,960*clamp(t/DUR),10,5);x.fill();
   x.fillStyle=C.red;x.beginPath();x.arc(78,160,11,0,7);x.globalAlpha=.55+.45*Math.sin(t*4);x.fill();x.globalAlpha=1;
-  txt('BÖRSENGESCHICHTE · VW 2008',106,162,36,C.white,{align:'left',w:800});
+  txt(TITLE,106,162,36,C.white,{align:'left',w:800});
   txt('Figur & Stimme computergeneriert',1020,212,24,'rgba(190,200,235,.75)',{align:'right',w:600});
 }
 
-window.init=()=>{S=DATA.sentences;DUR=DATA.duration;buildChunks();return DUR};
+let TITLE='BÖRSENGESCHICHTE · VW 2008', GEST=['both','point',null,'point','both','point','both','both','both',null,'point','wave'];
+let HITLIST=[[0,null],[4,'74'],[5,'Frei'],[6,'12'],[8,'1000'],[9,'20'],[11,null]];
+const HITS=()=>HITLIST.map(([k,w])=>w===null?(k?S[k].s:0):wt(k,w));
+window.init=()=>{S=DATA.sentences;DUR=DATA.duration;
+  const st=STORIES[DATA.story];
+  if(st){TITLE=st.title;ACCENT=st.ACCENT;MOOD=st.MOOD;SC=st.SC;GEST=st.GEST;HITLIST=[[0,null],...st.HITS]}
+  buildChunks();return DUR};
 window.render=(t)=>{
   const k=scene(t), st=k===0?0:S[k].s-0.18, u=t-st;
   x.setTransform(1,0,0,1,0,0);
@@ -426,7 +432,7 @@ window.render=(t)=>{
   if(k>0)x.globalAlpha=clamp(u/.14);
   SC[k](t, k===0?t:Math.max(0,t-S[k].s+0.18));
   x.restore();
-  avatar(t,k);
+  if(CHARS[DATA.character]) drawChar(t,k); else avatar(t,k);
   captions(t);
   header(t);
   if(k>0&&u<.12){x.fillStyle=`rgba(255,255,255,${.22*(1-u/.12)})`;x.fillRect(0,0,W,H)}
@@ -434,4 +440,6 @@ window.render=(t)=>{
 };
 </script>
 <script src="data.js"></script>
+<script src="chars.js"></script>
+<script src="stories.js"></script>
 </body></html>

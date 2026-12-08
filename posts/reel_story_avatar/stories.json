@@ -1,0 +1,40 @@
+{
+  "pizza": {
+    "sentences": [
+      "Zwei Pizzen für 10.000 Bitcoin. Das ist wirklich passiert.",
+      "Mai 2010. Ein Programmierer schreibt in ein Forum: Wer bringt mir Pizza gegen Bitcoin?",
+      "Jemand sagt Ja, und die Pizzen kommen.",
+      "Die Bitcoin waren damals rund 41 Dollar wert.",
+      "Heute wären es hunderte Millionen.",
+      "Deshalb ist der 22. Mai bis heute der Bitcoin Pizza Day.",
+      "Folg mir für mehr Börsengeschichten."
+    ],
+    "hits": [[0, "10.000"], [3, "41"], [4, "Millionen"]],
+    "dings": [[2, "Pizzen"], [5, "22."]],
+    "ticker": [4, "Heute", 4, "Millionen"],
+    "tense": [4, 5]
+  },
+  "barings": {
+    "sentences": [
+      "Ein einziger Händler versenkt eine 233 Jahre alte Bank.",
+      "Barings war Großbritanniens älteste Handelsbank.",
+      "In Singapur verzockt sich ihr junger Händler und versteckt Verluste auf einem Geheimkonto.",
+      "Januar 1995: In Kobe bebt die Erde, Japans Börse bricht ein.",
+      "Er setzt noch mehr ein, um alles zurückzuholen.",
+      "Am Ende fehlen 827 Millionen Pfund.",
+      "Die Bank ist pleite und geht für ein Pfund an die ING.",
+      "Folg mir für mehr Börsengeschichten."
+    ],
+    "hits": [[0, "versenkt"], [3, "bebt"], [5, "827"], [6, "Pfund"]],
+    "dings": [[2, "Geheimkonto"], [6, "ING"]],
+    "ticker": [5, "Am", 5, "Pfund"],
+    "tense": [3, 6]
+  },
+  "vw": {
+    "sentences": [],
+    "hits": [[1, "Autos"], [4, "74"], [5, "Frei"], [6, "12"], [8, "1000"], [9, "20"]],
+    "dings": [[3, "leihen"], [3, "verkaufen"], [3, "billiger"], [10, "Porsche"], [10, "geriet"], [10, "Ende"]],
+    "ticker": [8, "211", 8, "1000"],
+    "tense": [7, 9]
+  }
+}

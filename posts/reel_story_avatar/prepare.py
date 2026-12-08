@@ -16,7 +16,10 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).parent
-NAME = sys.argv[1]
+NAME, STORY, CHARACTER = sys.argv[1:4]
+CFG = json.loads((Path(__file__).parent / "stories.json").read_text(encoding="utf-8"))[STORY]
+BTC = float(sys.argv[4]) if len(sys.argv) > 4 else 0
+BTC_DATE = sys.argv[5] if len(sys.argv) > 5 else ""
 O = ROOT / "output" / NAME
 SR = 44100
 SPEED = 1.07
@@ -48,9 +51,10 @@ env = np.array([np.sqrt(np.mean(voice[i:i + hop] ** 2) + 1e-12) for i in range(0
 env = np.clip(env / np.percentile(env, 95), 0, 1)
 
 (O / "data.js").write_text("const DATA=" + json.dumps(
-    {"sentences": sents, "align": align, "env": [round(float(v), 3) for v in env], "fps": FPS, "duration": dur},
+    {"story": STORY, "character": CHARACTER, "btc": BTC, "btcDate": BTC_DATE, "sentences": sents, "align": align, "env": [round(float(v), 3) for v in env], "fps": FPS, "duration": dur},
     ensure_ascii=False) + ";", encoding="utf-8")
-shutil.copy(HERE / "scene.html", O / "scene.html")
+for f in ("scene.html", "chars.js", "stories.js"):
+    shutil.copy(HERE / f, O / f)
 
 # ---------- Musikbett ----------
 rng = np.random.default_rng(7)
@@ -76,7 +80,7 @@ BPM = 100
 beat = 60 / BPM
 chords = [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]  # Am F C G
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
-squeeze_start, squeeze_end = sents[7]["s"], sents[9]["s"]
+squeeze_start, squeeze_end = sents[CFG["tense"][0]]["s"], sents[CFG["tense"][1]]["s"]
 step = 0
 while step * beat / 2 < dur:
     at = step * beat / 2
@@ -131,20 +135,18 @@ def word_time(k, sub):
 add(impact(), 0.0, .38)
 for s in sents[1:]:
     add(whoosh(), s["s"] - .34, .5)
-for at in [word_time(1, "Autos"), word_time(4, "74"), word_time(5, "Frei"), word_time(6, "12"),
-           word_time(8, "1000") + .45, word_time(9, "20")]:
-    add(impact(), at, .36)
-# Ticken beim Kurssprung (steigende Tonhoehe)
-a, b = word_time(8, "211"), word_time(8, "1000") + .5
-at, k = a, 0
+for k_sent, w in CFG["hits"]:
+    add(impact(), word_time(k_sent, w) + (.45 if w == "1000" else 0), .36)
+# Ticken beim Hochzaehlen (steigende Tonhoehe)
+k1, w1, k2, w2 = CFG["ticker"]
+a, b = word_time(k1, w1), word_time(k2, w2) + .5
+at = a
 while at < b:
     add(tone(500 + 1300 * ((at - a) / (b - a)), .06, 55), at, .10)
     at += max(.035, .13 * (1 - (at - a) / (b - a)))
-    k += 1
-for k_sent, words in [(3, ["leihen", "verkaufen", "billiger"]), (10, ["Porsche", "geriet", "Ende"])]:
-    for w in words:
-        add(tone(880, .28, 14), word_time(k_sent, w), .09)
-        add(tone(1320, .28, 16), word_time(k_sent, w) + .07, .07)
+for k_sent, w in CFG["dings"]:
+    add(tone(880, .28, 14), word_time(k_sent, w), .09)
+    add(tone(1320, .28, 16), word_time(k_sent, w) + .07, .07)
 
 # Ducking unter der Stimme
 win = int(.12 * SR)

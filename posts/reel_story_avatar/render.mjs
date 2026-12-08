@@ -44,7 +44,7 @@ const evaluate = async (expression) => {
 const frame = async (t) => Buffer.from((await evaluate(`render(${t}); document.getElementById('c').toDataURL('image/jpeg',0.94)`)).split(',')[1], 'base64');
 
 try {
-  for (let i = 0; i < 100; i++) { if (await evaluate("typeof DATA!=='undefined' && typeof init==='function'")) break; await sleep(100); }
+  for (let i = 0; i < 100; i++) { if (await evaluate("typeof DATA!=='undefined' && typeof init==='function' && typeof STORIES!=='undefined' && typeof CHARS!=='undefined'")) break; await sleep(100); }
   const dur = await evaluate('init()');
   if (mode === 'stills') {
     for (const [n, t] of arg.split(',').entries()) fs.writeFileSync(path.join(work, `still_${String(n).padStart(2, '0')}.jpg`), await frame(Number(t)));
