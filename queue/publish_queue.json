@@ -6990,8 +6990,10 @@
   {
     "post_name": "story_video_ki_avatare",
     "action": "story_video",
-    "status": "pending",
-    "fire_at": "2026-12-09T00:54:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-09T00:54:00+01:00",
+    "claimed_by": "Surface4RA-17864-a08a39a0",
+    "claimed_at": "2026-12-08T23:54:47.342965+00:00"
   },
   {
     "post_name": "story_post_ankuendigung_reel_fuchs",
