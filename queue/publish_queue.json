@@ -6876,10 +6876,12 @@
   {
     "post_name": "heuteagenda_2026-12-08",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-08T07:00:00+01:00",
     "claimed_by": "runnervm5g69j-2459-9c0089c1",
-    "claimed_at": "2026-12-08T10:30:33.024259+00:00"
+    "claimed_at": "2026-12-08T10:30:33.024259+00:00",
+    "published_at": "2026-12-08T10:30:45.144645+00:00",
+    "media_id": "18095066339297955"
   },
   {
     "post_name": "fachbegriff_2026-12-08",
