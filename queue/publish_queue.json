@@ -6886,10 +6886,12 @@
   {
     "post_name": "fachbegriff_2026-12-08",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-08T09:00:00+01:00",
     "claimed_by": "runnervm5g69j-2459-9c0089c1",
-    "claimed_at": "2026-12-08T10:30:46.541449+00:00"
+    "claimed_at": "2026-12-08T10:30:46.541449+00:00",
+    "published_at": "2026-12-08T10:31:00.086519+00:00",
+    "media_id": "18400855345203908"
   },
   {
     "post_name": "zitat_2026-12-08",
