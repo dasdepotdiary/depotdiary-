@@ -158,5 +158,10 @@
     "term": "10-Q (Quartalsbericht)",
     "definition": "Der Quartalsbericht, den börsennotierte US-Unternehmen bei der Börsenaufsicht SEC einreichen. Er enthält Zahlen, Risiken und Angaben zu internen Kontrollen.",
     "example": "Wird die Frist nicht eingehalten, muss das Unternehmen die Verspätung bei der SEC anzeigen."
+  },
+  "2026-12-09": {
+    "term": "Zielspanne (Leitzins)",
+    "definition": "Die US-Notenbank gibt für ihren Leitzins keine einzelne Zahl vor, sondern eine Spanne. Innerhalb dieser Spanne leihen sich Banken über Nacht Geld.",
+    "example": "Die Spanne ist 0,25 Prozentpunkte breit."
   }
 }
