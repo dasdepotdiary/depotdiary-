@@ -6921,11 +6921,13 @@
   {
     "post_name": "reel_barings_bulle",
     "action": "reel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-09T00:05:00+01:00",
     "caption": "Ein Händler, eine 233 Jahre alte Bank. 🏦\n\n1995 fehlten Barings 827 Millionen Pfund. Die Bank ging für ein Pfund an die ING.\n\nKanntest du die Geschichte? 👇\n\nHistorisches Beispiel. Figur und Stimme computergeneriert. Keine Anlageberatung.\n\n#depotdiary #boerse #barings #boersengeschichte #finanzwissen #risiko",
     "claimed_by": "Surface4RA-44544-1b81ea8b",
-    "claimed_at": "2026-12-08T23:05:10.721737+00:00"
+    "claimed_at": "2026-12-08T23:05:10.721737+00:00",
+    "published_at": "2026-12-08T23:06:26.966938+00:00",
+    "media_id": "18124132685586050"
   },
   {
     "post_name": "reel_pizza_fuchs",
