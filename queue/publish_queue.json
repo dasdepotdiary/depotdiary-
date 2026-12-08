@@ -6906,9 +6906,16 @@
   {
     "post_name": "aktiencheck_2026-12-08",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-08T16:00:00+01:00",
     "claimed_by": "Surface4RA-56748-0e87ecca",
-    "claimed_at": "2026-12-08T17:29:53.699741+00:00"
+    "claimed_at": "2026-12-08T17:29:53.699741+00:00",
+    "published_at": "2026-12-08T17:30:52.138242+00:00",
+    "media_id": "18147797251593005",
+    "media_ids": [
+      "18147797251593005",
+      "18071634086789625",
+      "18029253155931036"
+    ]
   }
 ]
