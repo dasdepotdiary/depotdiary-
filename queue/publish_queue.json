@@ -6956,8 +6956,10 @@
   {
     "post_name": "story_post_ankuendigung_reel_barings",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-09T00:11:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-09T00:11:00+01:00",
+    "claimed_by": "Surface4RA-40320-355d2381",
+    "claimed_at": "2026-12-08T23:11:26.690440+00:00"
   },
   {
     "post_name": "heuteagenda_2026-12-09",
