@@ -7049,7 +7049,9 @@
   {
     "post_name": "story_post_ankuendigung_reel_baer",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-09T18:06:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-09T18:06:00+01:00",
+    "claimed_by": "runnervm5g69j-2232-398bff0d",
+    "claimed_at": "2026-12-09T22:20:32.586242+00:00"
   }
 ]
