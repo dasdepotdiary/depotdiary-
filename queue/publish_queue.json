@@ -6994,8 +6994,10 @@
   {
     "post_name": "aktiencheck_2026-12-09",
     "action": "story_sequence",
-    "status": "pending",
-    "fire_at": "2026-12-09T14:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-09T14:00:00+01:00",
+    "claimed_by": "runnervm5g69j-2232-398bff0d",
+    "claimed_at": "2026-12-09T22:15:48.556923+00:00"
   },
   {
     "post_name": "format_aktienquiz_2026-12-09",
