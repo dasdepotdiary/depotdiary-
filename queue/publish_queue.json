@@ -6984,10 +6984,12 @@
   {
     "post_name": "fachbegriff_2026-12-09",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-09T09:35:00+01:00",
     "claimed_by": "runnervm5g69j-2232-398bff0d",
-    "claimed_at": "2026-12-09T22:15:06.491644+00:00"
+    "claimed_at": "2026-12-09T22:15:06.491644+00:00",
+    "published_at": "2026-12-09T22:15:47.039327+00:00",
+    "media_id": "18148600738716665"
   },
   {
     "post_name": "aktiencheck_2026-12-09",
