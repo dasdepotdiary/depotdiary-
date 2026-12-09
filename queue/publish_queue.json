@@ -6994,10 +6994,17 @@
   {
     "post_name": "aktiencheck_2026-12-09",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-09T14:00:00+01:00",
     "claimed_by": "runnervm5g69j-2232-398bff0d",
-    "claimed_at": "2026-12-09T22:15:48.556923+00:00"
+    "claimed_at": "2026-12-09T22:15:48.556923+00:00",
+    "published_at": "2026-12-09T22:16:42.764500+00:00",
+    "media_id": "18146515657617252",
+    "media_ids": [
+      "18146515657617252",
+      "18119702945581773",
+      "18104544866552538"
+    ]
   },
   {
     "post_name": "format_aktienquiz_2026-12-09",
