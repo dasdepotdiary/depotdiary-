@@ -6966,8 +6966,10 @@
   {
     "post_name": "heuteagenda_2026-12-09",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-09T07:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-09T07:00:00+01:00",
+    "claimed_by": "ip-10-0-134-106-2403-33d2abe0",
+    "claimed_at": "2026-12-09T06:50:33.008465+00:00"
   },
   {
     "post_name": "fachbegriff_2026-12-09",
