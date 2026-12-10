@@ -7055,5 +7055,18 @@
     "claimed_at": "2026-12-09T22:20:32.586242+00:00",
     "published_at": "2026-12-09T22:21:11.055090+00:00",
     "media_id": "18025304231729068"
+  },
+  {
+    "post_name": "reel_knight_detektiv",
+    "action": "reel",
+    "status": "pending",
+    "fire_at": "2026-12-10T14:48:00+01:00",
+    "caption": "Ein Fehler im Code, 45 Minuten, mehr als 460 Millionen Dollar weg 💻💸\n\nAm 1. August 2012 hatte die Handelsfirma Knight Capital neuen Code falsch eingespielt. Aus 212 Kundenaufträgen wurden über 4 Millionen Orders. Schon vor Börsenstart hatten 97 automatische E-Mails einen Fehler gemeldet.\n\nHättest du sie gelesen? 👇\n\nErzählt von einem KI-Avatar (Figur und Stimme computergeneriert). Quelle: US-Börsenaufsicht SEC. Keine Anlageberatung.\n\n#börse #aktien #finanzwissen #wahregeschichte #software #kiavatar"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_knight",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-10T14:48:00+01:00"
   }
 ]
