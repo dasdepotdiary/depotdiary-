@@ -7070,9 +7070,11 @@
   {
     "post_name": "story_post_ankuendigung_reel_knight",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-10T14:48:00+01:00",
     "claimed_by": "Surface4RA-6708-1136ca20",
-    "claimed_at": "2026-12-10T13:49:21.045646+00:00"
+    "claimed_at": "2026-12-10T13:49:21.045646+00:00",
+    "published_at": "2026-12-10T13:49:31.377062+00:00",
+    "media_id": "18028621841943068"
   }
 ]
