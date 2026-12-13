@@ -7076,5 +7076,64 @@
     "claimed_at": "2026-12-10T13:49:21.045646+00:00",
     "published_at": "2026-12-10T13:49:31.377062+00:00",
     "media_id": "18028621841943068"
+  },
+  {
+    "post_name": "reel_verlust_professor",
+    "action": "reel",
+    "status": "pending",
+    "fire_at": "2026-12-13T15:32:00+01:00",
+    "caption": "Minus 50 % – und dann? 📉\n\n• Aus 1.000 € werden 500 €\n• Um wieder bei 1.000 € zu sein, brauchst du +100 %\n• −10 % → +11 % · −20 % → +25 % · −50 % → +100 % · −90 % → +900 %\n\nReine Mathematik, keine Prognose. Hast du das gewusst? 👇\n\nFigur & Stimme: KI-generiert. Keine Anlageberatung.\n\n#finanzwissen #investieren #aktien #prozentrechnung #verlust #depotdiary"
+  },
+  {
+    "post_name": "story_post_ankuendigung_reel_professor",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-13T15:33:00+01:00"
+  },
+  {
+    "post_name": "fachbegriff_2026-12-13",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-13T16:45:00+01:00"
+  },
+  {
+    "post_name": "aktiencheck_2026-12-13",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-13T18:00:00+01:00"
+  },
+  {
+    "post_name": "marktupdate_wochenrueckblick-13-12",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-12-13T19:00:00+01:00",
+    "slide_count": 7,
+    "caption": "Wochenrückblick: Fed-Zinserhöhung und ein Donnerstag im Minus.\n\nDow −3,48 %, S&P 500 −3,16 %, Nasdaq 100 −2,2 %. Die Fed hob den Leitzins auf 4,00 bis 4,25 % an, am Donnerstag verlor der S&P 500 2,91 %, am Freitag erholte sich die Nasdaq.\n\nKeine Anlageberatung -- nur Zahlen, die ich mir angeschaut habe.\n\n#depotdiary #boerse #wochenrueckblick #aktien #finanzen"
+  },
+  {
+    "post_name": "marktupdate_wochenrueckblick-13-12",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-13T19:15:00+01:00"
+  },
+  {
+    "post_name": "format_aktienquiz_2026-12-13",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-13T20:30:00+01:00"
+  },
+  {
+    "post_name": "marktupdate_wochenausblick-13-12",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-14T07:15:00+01:00"
+  },
+  {
+    "post_name": "marktupdate_wochenausblick-13-12",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-12-14T07:30:00+01:00",
+    "slide_count": 6,
+    "caption": "Wochenausblick: EZB, Oracle und Micron.\n\nMontagabend Oracle, Donnerstag die EZB-Entscheidung und Micron nach US-Börsenschluss, Freitag der große Verfall. Reine Terminübersicht, keine Prognose.\n\nKeine Anlageberatung -- nur Termine, die ich mir angeschaut habe.\n\n#depotdiary #boerse #wochenausblick #aktien #finanzen"
   }
 ]
