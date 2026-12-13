@@ -7101,8 +7101,10 @@
   {
     "post_name": "fachbegriff_2026-12-13",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-13T16:45:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-13T16:45:00+01:00",
+    "claimed_by": "runnervm5g69j-2455-e6bffdf1",
+    "claimed_at": "2026-12-13T16:42:03.316160+00:00"
   },
   {
     "post_name": "aktiencheck_2026-12-13",
