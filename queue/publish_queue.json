@@ -7080,9 +7080,11 @@
   {
     "post_name": "reel_verlust_professor",
     "action": "reel",
-    "status": "pending",
+    "status": "claiming",
     "fire_at": "2026-12-13T15:32:00+01:00",
-    "caption": "Minus 50 % – und dann? 📉\n\n• Aus 1.000 € werden 500 €\n• Um wieder bei 1.000 € zu sein, brauchst du +100 %\n• −10 % → +11 % · −20 % → +25 % · −50 % → +100 % · −90 % → +900 %\n\nReine Mathematik, keine Prognose. Hast du das gewusst? 👇\n\nFigur & Stimme: KI-generiert. Keine Anlageberatung.\n\n#finanzwissen #investieren #aktien #prozentrechnung #verlust #depotdiary"
+    "caption": "Minus 50 % – und dann? 📉\n\n• Aus 1.000 € werden 500 €\n• Um wieder bei 1.000 € zu sein, brauchst du +100 %\n• −10 % → +11 % · −20 % → +25 % · −50 % → +100 % · −90 % → +900 %\n\nReine Mathematik, keine Prognose. Hast du das gewusst? 👇\n\nFigur & Stimme: KI-generiert. Keine Anlageberatung.\n\n#finanzwissen #investieren #aktien #prozentrechnung #verlust #depotdiary",
+    "claimed_by": "Surface4RA-13644-ba716468",
+    "claimed_at": "2026-12-13T14:32:12.353847+00:00"
   },
   {
     "post_name": "story_post_ankuendigung_reel_professor",
