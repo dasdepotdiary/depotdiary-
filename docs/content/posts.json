@@ -1168,5 +1168,23 @@
     "excerpt": "Die Zahlen und die berichteten Hintergründe vom 7.12.",
     "cover": "assets/posts/marktupdate_montag-07-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenrueckblick-13-12",
+    "title": "Die letzte Börsenwoche: Dow -3,5 %, S&P 500 -3,2 %.",
+    "category": "marktupdate",
+    "date": "2026-12-13",
+    "excerpt": "Was vom 7.12. bis 11.12. passiert ist.",
+    "cover": "assets/posts/marktupdate_wochenrueckblick-13-12/slide_1.webp",
+    "url": null
+  },
+  {
+    "id": "marktupdate_wochenausblick-13-12",
+    "title": "Die Woche vor Weihnachten: EZB, Oracle, Micron.",
+    "category": "marktupdate",
+    "date": "2026-12-13",
+    "excerpt": "Ausgewählte Termine vom 14. bis 18. Dezember -- ohne Prognose.",
+    "cover": "assets/posts/marktupdate_wochenausblick-13-12/slide_1.webp",
+    "url": null
   }
 ]

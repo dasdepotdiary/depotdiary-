@@ -163,5 +163,10 @@
     "term": "Zielspanne (Leitzins)",
     "definition": "Die US-Notenbank gibt für ihren Leitzins keine einzelne Zahl vor, sondern eine Spanne. Innerhalb dieser Spanne leihen sich Banken über Nacht Geld.",
     "example": "Die Spanne ist 0,25 Prozentpunkte breit."
+  },
+  "2026-12-13": {
+    "term": "Großer Verfall (Hexensabbat)",
+    "definition": "Am dritten Freitag im März, Juni, September und Dezember laufen Optionen und Futures auf Indizes und Aktien gleichzeitig aus. Das nennt man großen Verfall oder Hexensabbat.",
+    "example": "Der nächste große Verfall ist am Freitag, 18. Dezember."
   }
 }

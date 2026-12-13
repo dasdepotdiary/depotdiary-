@@ -1,0 +1,29 @@
+{
+  "eyebrow": "WOCHENAUSBLICK",
+  "hook": "Die Woche vor Weihnachten: *EZB, Oracle, Micron*.",
+  "hook_sub": "Ausgewählte Termine vom 14. bis 18. Dezember -- ohne Prognose.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Montagabend: *Oracle*.",
+      "body": "Der Software- und Cloud-Konzern legt nach US-Börsenschluss Quartalszahlen vor, in deutscher Zeit gegen 22 Uhr."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: die *EZB* entscheidet.",
+      "body": "Die Europäische Zentralbank gibt ihre letzte Zinsentscheidung des Jahres bekannt. Am selben Tag entscheidet auch die Bank of England."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstagabend: *Micron*.",
+      "body": "Der Speicherchip-Hersteller berichtet nach US-Börsenschluss."
+    },
+    {
+      "type": "text",
+      "headline": "Freitag: der *große Verfall*.",
+      "body": "Am dritten Freitag im Dezember laufen Optionen und Futures aus. Dieser Termin wird oft als Hexensabbat bezeichnet. Die Bank of Japan gibt am selben Tag ihre Zinsentscheidung bekannt."
+    }
+  ],
+  "cta_headline": "Welcher Termin interessiert *dich*?",
+  "cta_body": "Schreib es in die Kommentare. Alle Uhrzeiten in deutscher Zeit. Keine Anlageberatung -- nur Termine, keine Prognose."
+}

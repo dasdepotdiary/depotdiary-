@@ -1,0 +1,45 @@
+{
+  "eyebrow": "WOCHENRÜCKBLICK",
+  "hook": "Die letzte Börsenwoche: *Dow -3,5 %, S&P 500 -3,2 %*.",
+  "hook_sub": "Was vom 7.12. bis 11.12. passiert ist.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Wochenbilanz* der Indizes.",
+      "stats": [
+        ["Dow Jones", "48.993,88", "-3,48%", "red"],
+        ["S&P 500", "7.066,17", "-3,16%", "red"],
+        ["Nasdaq 100", "26.312,85", "-2,2%", "red"]
+      ],
+      "note": "Schlusskurse 4.12. bis 11.12. Quellen: dpa-AFX, AktienCheck."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwoch: die *Fed* erhöht.",
+      "body": "Die US-Notenbank hob den Leitzins um 0,25 Prozentpunkte an. Die neue Zielspanne liegt bei 4,00 bis 4,25 %."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: der *Ausverkauf*.",
+      "body": "Der S&P 500 verlor am Donnerstag 2,91 %. Laut Berichten stoppte der Anbieter Nscale den Bau eines KI-Rechenzentrums in West Virginia wegen Finanzierungsengpässen."
+    },
+    {
+      "type": "text",
+      "headline": "Freitag: *Erholung* an der Nasdaq.",
+      "body": "Der Nasdaq 100 stieg am Freitag um 1,28 %. Der Dow gab um 0,31 % nach, der Ölpreis fiel deutlich, Öl- und Gasaktien standen unter Druck."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *Woche* bei Einzelwerten.",
+      "stats": [
+        ["Charter", "S&P-500-Spitze", "+16,95%", "green"],
+        ["Cisco", "Dow-Spitze", "+7,42%", "green"],
+        ["Caterpillar", "Dow-Schlusslicht", "-9,62%", "red"],
+        ["Bloom Energy", "S&P-500-Schluss", "-18,36%", "red"]
+      ],
+      "note": "Wochenveränderung 4.12. bis 11.12. Quelle: AktienCheck."
+    }
+  ],
+  "cta_headline": "Wie war *deine* Woche?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen und berichtete Fakten, keine Bewertung."
+}
