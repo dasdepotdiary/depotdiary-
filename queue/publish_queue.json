@@ -7195,9 +7195,11 @@
   {
     "post_name": "marktupdate_wochenausblick-13-12",
     "action": "carousel",
-    "status": "pending",
+    "status": "claiming",
     "fire_at": "2026-12-14T07:30:00+01:00",
     "slide_count": 6,
-    "caption": "Wochenausblick: EZB, Oracle und Micron.\n\nMontagabend Oracle, Donnerstag die EZB-Entscheidung und Micron nach US-Börsenschluss, Freitag der große Verfall. Reine Terminübersicht, keine Prognose.\n\nKeine Anlageberatung -- nur Termine, die ich mir angeschaut habe.\n\n#depotdiary #boerse #wochenausblick #aktien #finanzen"
+    "caption": "Wochenausblick: EZB, Oracle und Micron.\n\nMontagabend Oracle, Donnerstag die EZB-Entscheidung und Micron nach US-Börsenschluss, Freitag der große Verfall. Reine Terminübersicht, keine Prognose.\n\nKeine Anlageberatung -- nur Termine, die ich mir angeschaut habe.\n\n#depotdiary #boerse #wochenausblick #aktien #finanzen",
+    "claimed_by": "ip-10-0-141-186-2411-a4b6186c",
+    "claimed_at": "2026-12-14T07:03:25.922226+00:00"
   }
 ]
