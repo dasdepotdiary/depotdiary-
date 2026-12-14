@@ -7177,10 +7177,20 @@
   {
     "post_name": "marktupdate_wochenausblick-13-12",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-14T07:15:00+01:00",
     "claimed_by": "ip-10-0-141-186-2411-a4b6186c",
-    "claimed_at": "2026-12-14T07:02:20.955304+00:00"
+    "claimed_at": "2026-12-14T07:02:20.955304+00:00",
+    "published_at": "2026-12-14T07:03:24.823284+00:00",
+    "media_id": "18362200291168350",
+    "media_ids": [
+      "18362200291168350",
+      "18352375294248958",
+      "18112396415189369",
+      "17964069537263719",
+      "17873361198658614",
+      "18015727484770730"
+    ]
   },
   {
     "post_name": "marktupdate_wochenausblick-13-12",
