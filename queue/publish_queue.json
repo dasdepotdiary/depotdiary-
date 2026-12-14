@@ -7111,10 +7111,17 @@
   {
     "post_name": "aktiencheck_2026-12-13",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-13T18:00:00+01:00",
     "claimed_by": "Surface4RA-24468-7749bd94",
-    "claimed_at": "2026-12-14T00:03:08.734187+00:00"
+    "claimed_at": "2026-12-14T00:03:08.734187+00:00",
+    "published_at": "2026-12-14T00:03:59.278536+00:00",
+    "media_id": "18135219209497781",
+    "media_ids": [
+      "18135219209497781",
+      "18242427631318386",
+      "18148657090616397"
+    ]
   },
   {
     "post_name": "marktupdate_wochenrueckblick-13-12",
