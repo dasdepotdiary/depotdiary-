@@ -7111,8 +7111,10 @@
   {
     "post_name": "aktiencheck_2026-12-13",
     "action": "story_sequence",
-    "status": "pending",
-    "fire_at": "2026-12-13T18:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-13T18:00:00+01:00",
+    "claimed_by": "Surface4RA-24468-7749bd94",
+    "claimed_at": "2026-12-14T00:03:08.734187+00:00"
   },
   {
     "post_name": "marktupdate_wochenrueckblick-13-12",
