@@ -7138,8 +7138,10 @@
   {
     "post_name": "marktupdate_wochenrueckblick-13-12",
     "action": "story_sequence",
-    "status": "pending",
-    "fire_at": "2026-12-13T19:15:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-13T19:15:00+01:00",
+    "claimed_by": "ip-10-0-141-186-2411-a4b6186c",
+    "claimed_at": "2026-12-14T06:59:59.482467+00:00"
   },
   {
     "post_name": "format_aktienquiz_2026-12-13",
