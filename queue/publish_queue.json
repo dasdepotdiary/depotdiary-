@@ -7126,12 +7126,14 @@
   {
     "post_name": "marktupdate_wochenrueckblick-13-12",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-13T19:00:00+01:00",
     "slide_count": 7,
     "caption": "Wochenrückblick: Fed-Zinserhöhung und ein Donnerstag im Minus.\n\nDow −3,48 %, S&P 500 −3,16 %, Nasdaq 100 −2,2 %. Die Fed hob den Leitzins auf 4,00 bis 4,25 % an, am Donnerstag verlor der S&P 500 2,91 %, am Freitag erholte sich die Nasdaq.\n\nKeine Anlageberatung -- nur Zahlen, die ich mir angeschaut habe.\n\n#depotdiary #boerse #wochenrueckblick #aktien #finanzen",
     "claimed_by": "ip-10-0-141-186-2411-a4b6186c",
-    "claimed_at": "2026-12-14T06:59:13.784221+00:00"
+    "claimed_at": "2026-12-14T06:59:13.784221+00:00",
+    "published_at": "2026-12-14T06:59:58.348846+00:00",
+    "media_id": "18401650513162088"
   },
   {
     "post_name": "marktupdate_wochenrueckblick-13-12",
