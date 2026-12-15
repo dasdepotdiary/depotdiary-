@@ -7218,8 +7218,10 @@
   {
     "post_name": "story_post_ankuendigung_buffett_2026-12-15",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-15T01:30:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-15T01:30:00+01:00",
+    "claimed_by": "Surface4RA-15504-a08b90b9",
+    "claimed_at": "2026-12-15T00:32:05.871193+00:00"
   },
   {
     "post_name": "tagesereignisse_2026-12-14",
