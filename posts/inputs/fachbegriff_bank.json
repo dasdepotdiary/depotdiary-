@@ -173,5 +173,10 @@
     "term": "ZEW-Index",
     "definition": "Das Forschungsinstitut ZEW befragt jeden Monat Fachleute aus dem Finanzsektor, wie sie die Konjunktur in den nächsten sechs Monaten einschätzen.",
     "example": "Ein Wert über null heißt: Mehr Befragte erwarten eine Verbesserung als eine Verschlechterung."
+  },
+  "2026-12-16": {
+    "term": "Einkaufsmanagerindex (PMI)",
+    "definition": "Für diesen Index werden Einkaufsverantwortliche in Unternehmen befragt, etwa zu Aufträgen, Produktion und Beschäftigung.",
+    "example": "Über 50 Punkte heißt Wachstum, unter 50 Punkte Rückgang."
   }
 }
