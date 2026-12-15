@@ -7304,11 +7304,13 @@
   {
     "post_name": "reel_schaetzshow_1",
     "action": "reel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-15T01:50:00+01:00",
     "caption": "3 Fragen, 3 Sekunden ⏱️ Schaffst du alle?\n\nSchreib dein Ergebnis in die Kommentare: 0, 1, 2 oder 3? 👇\n\nFigur & Stimme: KI-generiert. Reine Rechenbeispiele, keine Anlageberatung.\n\n#finanzwissen #quiz #zinseszins #inflation #geld #depotdiary",
     "claimed_by": "Surface4RA-17556-dad0bd4c",
-    "claimed_at": "2026-12-15T00:55:09.156827+00:00"
+    "claimed_at": "2026-12-15T00:55:09.156827+00:00",
+    "published_at": "2026-12-15T00:56:11.934803+00:00",
+    "media_id": "18149449435582389"
   },
   {
     "post_name": "story_post_ankuendigung_schaetzshow_1",
