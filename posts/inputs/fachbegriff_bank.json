@@ -168,5 +168,10 @@
     "term": "Großer Verfall (Hexensabbat)",
     "definition": "Am dritten Freitag im März, Juni, September und Dezember laufen Optionen und Futures auf Indizes und Aktien gleichzeitig aus. Das nennt man großen Verfall oder Hexensabbat.",
     "example": "Der nächste große Verfall ist am Freitag, 18. Dezember."
+  },
+  "2026-12-15": {
+    "term": "ZEW-Index",
+    "definition": "Das Forschungsinstitut ZEW befragt jeden Monat Fachleute aus dem Finanzsektor, wie sie die Konjunktur in den nächsten sechs Monaten einschätzen.",
+    "example": "Ein Wert über null heißt: Mehr Befragte erwarten eine Verbesserung als eine Verschlechterung."
   }
 }
