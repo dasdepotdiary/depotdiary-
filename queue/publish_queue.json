@@ -7228,8 +7228,10 @@
   {
     "post_name": "tagesereignisse_2026-12-14",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-15T01:50:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-15T01:50:00+01:00",
+    "claimed_by": "Surface4RA-17556-dad0bd4c",
+    "claimed_at": "2026-12-15T00:51:40.594762+00:00"
   },
   {
     "post_name": "tagesupdate_2026-12-15",
