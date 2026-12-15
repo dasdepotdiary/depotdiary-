@@ -7258,11 +7258,13 @@
   {
     "post_name": "reel_news_2026-12-15",
     "action": "reel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-15T01:50:00+01:00",
     "caption": "Börse heute, Dienstag 15.12. 📊\n\n• Montag: Dow −1,01 %, S&P 500 −1,15 %, Nasdaq −1,18 %\n• DAX +0,17 % auf 25.358 Punkte\n• Oracle: 38 % mehr Umsatz im Quartal\n• Heute: 11:00 ZEW-Index, 14:30 US-Erzeugerpreise\n\nWorauf schaust du heute? 👇\n\nFigur & Stimme: KI-generiert. Keine Anlageberatung.\n\n#boerse #aktien #dax #wallstreet #finanzen #depotdiary",
     "claimed_by": "Surface4RA-17556-dad0bd4c",
-    "claimed_at": "2026-12-15T00:52:44.232594+00:00"
+    "claimed_at": "2026-12-15T00:52:44.232594+00:00",
+    "published_at": "2026-12-15T00:53:33.942169+00:00",
+    "media_id": "17994608484082530"
   },
   {
     "post_name": "story_post_ankuendigung_news_2026-12-15",
