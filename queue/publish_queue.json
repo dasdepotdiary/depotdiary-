@@ -7248,10 +7248,12 @@
   {
     "post_name": "heuteagenda_2026-12-15",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-15T01:50:00+01:00",
     "claimed_by": "Surface4RA-17556-dad0bd4c",
-    "claimed_at": "2026-12-15T00:52:24.454491+00:00"
+    "claimed_at": "2026-12-15T00:52:24.454491+00:00",
+    "published_at": "2026-12-15T00:52:41.781205+00:00",
+    "media_id": "18139493428672642"
   },
   {
     "post_name": "reel_news_2026-12-15",
