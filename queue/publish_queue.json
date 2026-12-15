@@ -7315,9 +7315,11 @@
   {
     "post_name": "story_post_ankuendigung_schaetzshow_1",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-15T01:50:00+01:00",
     "claimed_by": "Surface4RA-17556-dad0bd4c",
-    "claimed_at": "2026-12-15T00:56:14.492772+00:00"
+    "claimed_at": "2026-12-15T00:56:14.492772+00:00",
+    "published_at": "2026-12-15T00:56:31.679016+00:00",
+    "media_id": "18109194098369821"
   }
 ]
