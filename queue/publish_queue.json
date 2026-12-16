@@ -7335,7 +7335,9 @@
   {
     "post_name": "fachbegriff_2026-12-16",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-16T07:05:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-16T07:05:00+01:00",
+    "claimed_by": "runnervm5g69j-2377-f8de499c",
+    "claimed_at": "2026-12-16T11:29:25.651341+00:00"
   }
 ]
