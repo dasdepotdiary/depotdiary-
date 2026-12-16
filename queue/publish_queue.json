@@ -7325,8 +7325,10 @@
   {
     "post_name": "heuteagenda_2026-12-16",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-16T07:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-16T07:00:00+01:00",
+    "claimed_by": "runnervm5g69j-2377-f8de499c",
+    "claimed_at": "2026-12-16T11:29:13.850499+00:00"
   },
   {
     "post_name": "fachbegriff_2026-12-16",
