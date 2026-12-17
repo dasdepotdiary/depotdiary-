@@ -7345,7 +7345,9 @@
   {
     "post_name": "tagesupdate_2026-12-17",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-17T10:30:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-17T10:30:00+01:00",
+    "claimed_by": "runnervm5g69j-2170-9dcd487b",
+    "claimed_at": "2026-12-17T14:58:28.838302+00:00"
   }
 ]
