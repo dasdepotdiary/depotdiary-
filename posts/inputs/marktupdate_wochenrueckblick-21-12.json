@@ -1,0 +1,46 @@
+{
+  "eyebrow": "WOCHENRÜCKBLICK",
+  "hook": "Die Woche der Erholung: *Nasdaq +5,5 %, Nvidia +10,7 %*.",
+  "hook_sub": "Was vom 14.12. bis 18.12. passiert ist.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Wochenbilanz* der Indizes.",
+      "stats": [
+        ["Nasdaq", "24.888,18", "+5,51%", "green"],
+        ["S&P 500", "7.301,33", "+3,33%", "green"],
+        ["Dow Jones", "49.574,63", "+1,19%", "green"],
+        ["DAX", "25.464,88", "+0,59%", "green"]
+      ],
+      "note": "Schlusskurse 11.12. bis 18.12. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "text",
+      "headline": "Dienstag: der *Tiefpunkt*.",
+      "body": "Der S&P 500 schloss am Dienstag bei 6.893,46 Punkten, der Dow bei 47.713,51. Beides waren die tiefsten Schlussstände der Woche."
+    },
+    {
+      "type": "text",
+      "headline": "Donnerstag: die *Wende*.",
+      "body": "Der S&P 500 stieg am Donnerstag von 6.974 auf 7.197 Punkte, die Nasdaq von 23.449 auf 24.420. Am Freitag legten beide weiter zu."
+    },
+    {
+      "type": "text",
+      "headline": "Der *Angstindex* VIX.",
+      "body": "Der VIX fiel in der Woche von 23,25 auf 17,39 Punkte und lag damit am Freitag 25 % tiefer als eine Woche zuvor."
+    },
+    {
+      "type": "stats",
+      "headline": "Die *Woche* bei Einzelwerten.",
+      "stats": [
+        ["Oracle", "120,46 USD", "+24,0%", "green"],
+        ["Nvidia", "141,22 USD", "+10,7%", "green"],
+        ["Micron", "806,37 USD", "+6,6%", "green"],
+        ["Gold", "3.678 USD", "-1,8%", "red"]
+      ],
+      "note": "Gegenüber 11.12. Gold: Future. Quelle: Yahoo Finance."
+    }
+  ],
+  "cta_headline": "Wie war *deine* Woche?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen, keine Bewertung."
+}

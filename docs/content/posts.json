@@ -1186,5 +1186,14 @@
     "excerpt": "Ausgewählte Termine vom 14. bis 18. Dezember -- ohne Prognose.",
     "cover": "assets/posts/marktupdate_wochenausblick-13-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenrueckblick-21-12",
+    "title": "Die Woche der Erholung: Nasdaq +5,5 %, Nvidia +10,7 %.",
+    "category": "marktupdate",
+    "date": "2026-12-21",
+    "excerpt": "Was vom 14.12. bis 18.12. passiert ist.",
+    "cover": "assets/posts/marktupdate_wochenrueckblick-21-12/slide_1.webp",
+    "url": null
   }
 ]
