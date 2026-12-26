@@ -1,0 +1,46 @@
+{
+  "eyebrow": "WOCHENRÜCKBLICK",
+  "hook": "Die Weihnachtswoche: *Dow +2,0 %, S&P 500 +1,8 %*.",
+  "hook_sub": "Was vom 21.12. bis 24.12. passiert ist.",
+  "sections": [
+    {
+      "type": "stats",
+      "headline": "Die *Wochenbilanz* der Indizes.",
+      "stats": [
+        ["Dow Jones", "50.539,15", "+1,95%", "green"],
+        ["S&P 500", "7.430,93", "+1,78%", "green"],
+        ["Nasdaq", "25.187,15", "+1,20%", "green"],
+        ["DAX", "26.305,62", "+3,30%", "green"]
+      ],
+      "note": "Gegenüber 18.12. USA bis 24.12., DAX bis 23.12. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "text",
+      "headline": "Der *Angstindex* sinkt weiter.",
+      "body": "Der VIX fiel von 17,39 auf 14,82 Punkte, ein Minus von rund 15 % innerhalb der Woche."
+    },
+    {
+      "type": "stats",
+      "headline": "Große *Tech-Werte*.",
+      "stats": [
+        ["Amazon", "274,21 USD", "+3,7%", "green"],
+        ["Alphabet", "292,91 USD", "+3,7%", "green"],
+        ["Meta", "736,89 USD", "+3,4%", "green"],
+        ["Micron", "760,19 USD", "-5,7%", "red"]
+      ],
+      "note": "Gegenüber 18.12., Schlusskurse 24.12. Quelle: Yahoo Finance."
+    },
+    {
+      "type": "stats",
+      "headline": "Bitcoin und *Gold*.",
+      "stats": [
+        ["Bitcoin", "49.144 USD", "+7,5%", "green"],
+        ["Gold", "3.647 USD", "-0,9%", "red"],
+        ["Silber", "42,42 USD", "-0,8%", "red"]
+      ],
+      "note": "Gegenüber 18.12. Bitcoin: Stand 26.12. Gold und Silber: Future."
+    }
+  ],
+  "cta_headline": "Wie war *deine* Woche?",
+  "cta_body": "Schreib es in die Kommentare. Keine Anlageberatung -- nur Zahlen, keine Bewertung."
+}
