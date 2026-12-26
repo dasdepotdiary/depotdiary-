@@ -7354,12 +7354,14 @@
   {
     "post_name": "marktupdate_wochenrueckblick-26-12",
     "action": "carousel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-26T23:22:00+01:00",
     "caption": "Die Weihnachtswoche an der Börse 🎄\n\nDow +1,95 %, S&P 500 +1,78 %, Nasdaq +1,20 %, DAX +3,30 % (bis 23.12.). Bitcoin +7,5 % (Stand 26.12.).\n\nWie war deine Woche: Plus oder Minus? 👇\n\nKeine Anlageberatung. Quelle: Yahoo Finance, Vergleich zum 18.12.\n\n#börse #aktien #dax #etf #depot #finanzen #wochenrückblick",
     "slide_count": 6,
     "claimed_by": "Surface4RA-9776-7f224601",
-    "claimed_at": "2026-12-26T22:23:47.733482+00:00"
+    "claimed_at": "2026-12-26T22:23:47.733482+00:00",
+    "published_at": "2026-12-26T22:24:36.081986+00:00",
+    "media_id": "18101975612138535"
   },
   {
     "post_name": "marktupdate_wochenrueckblick-26-12",
