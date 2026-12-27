@@ -1,0 +1,35 @@
+{
+  "eyebrow": "WOCHENAUSBLICK",
+  "hook": "Die *letzte Börsenwoche* des Jahres.",
+  "hook_sub": "28.12. bis 01.01.: Was ansteht.",
+  "sections": [
+    {
+      "type": "text",
+      "headline": "Wann wird *gehandelt*?",
+      "body": "Xetra: letzter Handelstag ist Mittwoch, 30.12., nur bis 14 Uhr. Donnerstag und Freitag geschlossen. New York: Donnerstag offen, Freitag (1.1.) geschlossen."
+    },
+    {
+      "type": "text",
+      "headline": "Mittwoch: das *Fed-Protokoll*.",
+      "body": "Am 30.12. um 20 Uhr deutscher Zeit erscheint das Protokoll der US-Notenbank zur Sitzung vom 8. und 9. Dezember."
+    },
+    {
+      "type": "text",
+      "headline": "Die *US-Daten*.",
+      "body": "Dienstag 15:00 Uhr: Case-Shiller-Hauspreise. Mittwoch 15:45 Uhr: Einkaufsmanagerindex Chicago. Donnerstag 14:30 Uhr: Erstanträge auf Arbeitslosenhilfe."
+    },
+    {
+      "type": "stats",
+      "headline": "So steht *2026* bisher.",
+      "stats": [
+        ["S&P 500", "7.430,93", "+8,6%", "green"],
+        ["Nasdaq", "25.187,15", "+8,4%", "green"],
+        ["DAX", "26.305,62", "+7,4%", "green"],
+        ["Dow Jones", "50.539,15", "+5,2%", "green"]
+      ],
+      "note": "Gegenüber Jahresende 2025. USA: Stand 24.12., DAX: 23.12. Quelle: Yahoo Finance."
+    }
+  ],
+  "cta_headline": "Wie war *dein* Börsenjahr?",
+  "cta_body": "Plus oder Minus? Schreib es in die Kommentare. Keine Anlageberatung -- nur Termine und Zahlen."
+}

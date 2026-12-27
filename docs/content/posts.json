@@ -1204,5 +1204,14 @@
     "excerpt": "Was vom 21.12. bis 24.12. passiert ist.",
     "cover": "assets/posts/marktupdate_wochenrueckblick-26-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_wochenausblick-27-12",
+    "title": "Die letzte Börsenwoche des Jahres.",
+    "category": "marktupdate",
+    "date": "2026-12-27",
+    "excerpt": "28.12. bis 01.01.: Was ansteht.",
+    "cover": "assets/posts/marktupdate_wochenausblick-27-12/slide_1.webp",
+    "url": null
   }
 ]
