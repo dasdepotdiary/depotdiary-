@@ -7397,8 +7397,10 @@
   {
     "post_name": "marktupdate_wochenausblick-27-12",
     "action": "story_sequence",
-    "status": "pending",
+    "status": "claiming",
     "fire_at": "2026-12-27T21:51:00+01:00",
-    "slide_count": 6
+    "slide_count": 6,
+    "claimed_by": "Surface4RA-37852-09e2515b",
+    "claimed_at": "2026-12-27T20:53:32.926271+00:00"
   }
 ]
