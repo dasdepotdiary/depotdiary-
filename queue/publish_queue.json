@@ -7381,5 +7381,20 @@
       "17937188742161508",
       "18363390136220639"
     ]
+  },
+  {
+    "post_name": "marktupdate_wochenausblick-27-12",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-12-27T21:51:00+01:00",
+    "caption": "Die letzte Börsenwoche 2026 📅\n\nXetra handelt bis Mittwoch 14 Uhr, am Mittwochabend kommt das Fed-Protokoll.\n\nWie war dein Börsenjahr: Plus oder Minus? 👇\n\nKeine Anlageberatung. Zahlen: Yahoo Finance, Stand 24.12. (DAX 23.12.).\n\n#börse #aktien #dax #etf #depot #finanzen #wochenausblick",
+    "slide_count": 6
+  },
+  {
+    "post_name": "marktupdate_wochenausblick-27-12",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-27T21:51:00+01:00",
+    "slide_count": 6
   }
 ]
