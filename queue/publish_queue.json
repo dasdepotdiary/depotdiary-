@@ -7427,10 +7427,12 @@
   {
     "post_name": "story_post_ankuendigung_schaetz_2026",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-28T12:00:00+01:00",
     "claimed_by": "runnervmee2he-2251-51413b8c",
-    "claimed_at": "2026-12-28T21:10:31.255621+00:00"
+    "claimed_at": "2026-12-28T21:10:31.255621+00:00",
+    "published_at": "2026-12-28T21:11:10.198175+00:00",
+    "media_id": "18083731382738616"
   },
   {
     "post_name": "reel_oma_fragt",
