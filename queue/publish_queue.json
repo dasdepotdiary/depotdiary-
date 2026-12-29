@@ -7437,11 +7437,13 @@
   {
     "post_name": "reel_oma_fragt",
     "action": "reel",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-29T12:00:00+01:00",
     "caption": "Wenn Oma erfährt, dass du Aktien hast 👵\n\nWelche Frage hast du schon gehört? 1, 2, 3 oder 4? 👇\n\nKI-Avatar, Figur und Stimme computergeneriert. Keine Anlageberatung.\n\n#aktien #börse #familie #finanzen #depot #depotdiary",
     "claimed_by": "runnervmee2he-2473-49f85804",
-    "claimed_at": "2026-12-29T12:10:25.033000+00:00"
+    "claimed_at": "2026-12-29T12:10:25.033000+00:00",
+    "published_at": "2026-12-29T12:11:02.025422+00:00",
+    "media_id": "18127221865979454"
   },
   {
     "post_name": "story_post_ankuendigung_oma_fragt",
