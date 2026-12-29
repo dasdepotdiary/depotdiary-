@@ -7448,7 +7448,9 @@
   {
     "post_name": "story_post_ankuendigung_oma_fragt",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-29T12:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-29T12:00:00+01:00",
+    "claimed_by": "runnervmee2he-2473-49f85804",
+    "claimed_at": "2026-12-29T12:11:03.518106+00:00"
   }
 ]
