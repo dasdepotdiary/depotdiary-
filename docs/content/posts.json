@@ -1213,5 +1213,14 @@
     "excerpt": "28.12. bis 01.01.: Was ansteht.",
     "cover": "assets/posts/marktupdate_wochenausblick-27-12/slide_1.webp",
     "url": null
+  },
+  {
+    "id": "marktupdate_jahresbilanz-30-12",
+    "title": "Der DAX ist durch: +8,6 % in 2026.",
+    "category": "marktupdate",
+    "date": "2026-12-30",
+    "excerpt": "Das Börsenjahr in Zahlen.",
+    "cover": "assets/posts/marktupdate_jahresbilanz-30-12/slide_1.webp",
+    "url": null
   }
 ]

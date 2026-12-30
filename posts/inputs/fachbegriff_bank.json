@@ -178,5 +178,10 @@
     "term": "Einkaufsmanagerindex (PMI)",
     "definition": "Für diesen Index werden Einkaufsverantwortliche in Unternehmen befragt, etwa zu Aufträgen, Produktion und Beschäftigung.",
     "example": "Über 50 Punkte heißt Wachstum, unter 50 Punkte Rückgang."
+  },
+  "2026-12-30": {
+    "term": "Fed-Protokoll",
+    "definition": "Die schriftliche Zusammenfassung einer Sitzung der US-Notenbank. Sie erscheint drei Wochen nach der Zinsentscheidung.",
+    "example": "Darin steht, welche Argumente die Mitglieder diskutiert haben und wie breit die Zustimmung war."
   }
 }
