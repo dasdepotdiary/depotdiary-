@@ -7499,10 +7499,12 @@
   {
     "post_name": "fachbegriff_2026-12-30",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-30T23:14:00+01:00",
     "claimed_by": "Surface4RA-44508-d62588c4",
-    "claimed_at": "2026-12-30T22:17:48.310457+00:00"
+    "claimed_at": "2026-12-30T22:17:48.310457+00:00",
+    "published_at": "2026-12-30T22:18:01.693756+00:00",
+    "media_id": "17922448950560242"
   },
   {
     "post_name": "heuteagenda_2026-12-31",
