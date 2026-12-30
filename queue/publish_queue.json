@@ -7489,8 +7489,10 @@
   {
     "post_name": "tagesereignisse_2026-12-30",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-30T23:14:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-30T23:14:00+01:00",
+    "claimed_by": "Surface4RA-44508-d62588c4",
+    "claimed_at": "2026-12-30T22:17:34.209685+00:00"
   },
   {
     "post_name": "fachbegriff_2026-12-30",
