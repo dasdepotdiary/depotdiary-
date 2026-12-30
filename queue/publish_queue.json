@@ -7470,11 +7470,21 @@
   {
     "post_name": "marktupdate_jahresbilanz-30-12",
     "action": "story_sequence",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-30T23:14:00+01:00",
     "slide_count": 6,
     "claimed_by": "Surface4RA-44508-d62588c4",
-    "claimed_at": "2026-12-30T22:16:24.063255+00:00"
+    "claimed_at": "2026-12-30T22:16:24.063255+00:00",
+    "published_at": "2026-12-30T22:17:31.438854+00:00",
+    "media_id": "18030102206762575",
+    "media_ids": [
+      "18030102206762575",
+      "18230005927340135",
+      "18127398193943523",
+      "18111477110371297",
+      "18111002951373444",
+      "18136560670921467"
+    ]
   },
   {
     "post_name": "tagesereignisse_2026-12-30",
