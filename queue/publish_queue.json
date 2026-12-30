@@ -7454,5 +7454,38 @@
     "claimed_at": "2026-12-29T12:11:03.518106+00:00",
     "published_at": "2026-12-29T12:11:12.525645+00:00",
     "media_id": "18151851616586374"
+  },
+  {
+    "post_name": "marktupdate_jahresbilanz-30-12",
+    "action": "carousel",
+    "status": "pending",
+    "fire_at": "2026-12-30T23:14:00+01:00",
+    "caption": "Der DAX ist durch: +8,6 % in 2026 📈\n\nS&P 500 +7,1 %, Nasdaq +6,4 %, Dow +4,0 % (Stand 30.12., ein US-Handelstag fehlt). Bitcoin −44 %.\n\nUnd dein Jahr: Plus oder Minus? 👇\n\nKeine Anlageberatung. Quelle: Yahoo Finance.\n\n#börse #aktien #dax #börsenjahr2026 #etf #depot #finanzen",
+    "slide_count": 6
+  },
+  {
+    "post_name": "marktupdate_jahresbilanz-30-12",
+    "action": "story_sequence",
+    "status": "pending",
+    "fire_at": "2026-12-30T23:14:00+01:00",
+    "slide_count": 6
+  },
+  {
+    "post_name": "tagesereignisse_2026-12-30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-30T23:14:00+01:00"
+  },
+  {
+    "post_name": "fachbegriff_2026-12-30",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-30T23:14:00+01:00"
+  },
+  {
+    "post_name": "heuteagenda_2026-12-31",
+    "action": "story",
+    "status": "pending",
+    "fire_at": "2026-12-31T07:00:00+01:00"
   }
 ]
