@@ -7509,10 +7509,12 @@
   {
     "post_name": "heuteagenda_2026-12-31",
     "action": "story",
-    "status": "claiming",
+    "status": "done",
     "fire_at": "2026-12-31T07:00:00+01:00",
     "claimed_by": "runnervmee2he-2398-9ebff76d",
-    "claimed_at": "2026-12-31T11:17:02.073192+00:00"
+    "claimed_at": "2026-12-31T11:17:02.073192+00:00",
+    "published_at": "2026-12-31T11:17:11.139237+00:00",
+    "media_id": "18125114500977978"
   },
   {
     "post_name": "reel_topflop_2026",
