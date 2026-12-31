@@ -7530,7 +7530,9 @@
   {
     "post_name": "story_post_ankuendigung_topflop_2026",
     "action": "story",
-    "status": "pending",
-    "fire_at": "2026-12-31T12:00:00+01:00"
+    "status": "claiming",
+    "fire_at": "2026-12-31T12:00:00+01:00",
+    "claimed_by": "runnervmee2he-2398-9ebff76d",
+    "claimed_at": "2026-12-31T11:17:48.018157+00:00"
   }
 ]
